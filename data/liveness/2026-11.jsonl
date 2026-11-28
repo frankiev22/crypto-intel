@@ -2291,3 +2291,21 @@
 {"name": "paperv3.close", "ts": 1795867665, "n": 1, "detail": "USFF NO_SELL_ROUTE", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1795867723, "n": 396, "detail": "396 rows, universe 257, 21 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1795867723, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795895922, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795895922, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795895923, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795895925, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1795895926, "n": 1, "detail": "CircvYSMqgwhmyxR5x9TDWBJ", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795895926, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795895926, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795895928, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795895928, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795895928, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795895930, "n": 7, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1795895930, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1795895937, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1795895937, "n": 12, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1795895938, "n": 1, "detail": "OKOWARE NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1795895938, "n": 1, "detail": "PMUP NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1795895967, "n": 381, "detail": "381 rows, universe 238, 18 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1795895968, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
