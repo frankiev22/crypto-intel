@@ -1,32 +1,17 @@
 {
- "EHwaPAwFALx5WBQLL5BHp3GiaShLq9tgdQRure9HQE3h": {
-  "contract": "EHwaPAwFALx5WBQLL5BHp3GiaShLq9tgdQRure9HQE3h",
-  "pair": "J296qu6Cq9tSzfPy3dcCc3xMU55faZixzxYZLZbagNsA",
-  "symbol": "NOTHING",
+ "FehCo4o2DbwkXnSUpjj24NpS6DEv5VCgFXqBxVQiaVh2": {
+  "contract": "FehCo4o2DbwkXnSUpjj24NpS6DEv5VCgFXqBxVQiaVh2",
+  "pair": "47FwJKAKK7Twiu6jvK9EABqK3V8Ky7EBhwabZwDBxgb1",
+  "symbol": "KINDA",
   "network": "solana",
-  "added_ts": 1795895922,
-  "added_fdv": 45753.0,
-  "added_vol_h1": 15825.36,
-  "added_liq": 0.0,
-  "added_venue": "amm",
-  "checks": 1,
-  "last_fdv": 35954.0,
-  "last_vol_h1": null,
-  "peak_fdv": 45753.0
- },
- "DkNQA6VxeZtx8kFwES18bVbFvM6d5ZiVk1iXtPVrQD51": {
-  "contract": "DkNQA6VxeZtx8kFwES18bVbFvM6d5ZiVk1iXtPVrQD51",
-  "pair": "6rwseW6b7jcpHDjKf3AQwQv5geakirPrR2Wv8GzqDhBL",
-  "symbol": "TRENCHOPOL",
-  "network": "solana",
-  "added_ts": 1795914785,
-  "added_fdv": 51971.0,
-  "added_vol_h1": 39814.72,
-  "added_liq": 16358.28,
+  "added_ts": 1795974220,
+  "added_fdv": 54040.0,
+  "added_vol_h1": 71804.49,
+  "added_liq": 17688.48,
   "added_venue": "amm",
   "checks": 0,
-  "last_fdv": 51971.0,
-  "last_vol_h1": 39814.72,
-  "peak_fdv": 51971.0
+  "last_fdv": 54040.0,
+  "last_vol_h1": 71804.49,
+  "peak_fdv": 54040.0
  }
 }
