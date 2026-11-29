@@ -21732,5 +21732,21 @@
   "keys": [
    "DkNQA6VxeZtx8kFwES18bVbFvM6d5ZiVk1iXtPVrQD51"
   ]
+ },
+ "scanner-hit:hzwvbntfhaiyrhutcasuvzuykenactgjkopnrf": {
+  "first_seen": "2026-11-29T08:54:00+00:00",
+  "count": 1,
+  "example": "scanner-hit: 2H4Z7WVbntfhaiy2RH1UtcaSu2vzUykEnAcTgJkopnRf",
+  "keys": [
+   "2H4Z7WVbntfhaiy2RH1UtcaSu2vzUykEnAcTgJkopnRf"
+  ]
+ },
+ "scanner-hit:ahoughpjdrrotwdygkrnqyxprwafwskftjzde": {
+  "first_seen": "2026-11-29T08:54:00+00:00",
+  "count": 1,
+  "example": "scanner-hit: Ahou4gH6PJdrrotWDY5GkrNQyXprwa9FWsKFT2jzDe63",
+  "keys": [
+   "Ahou4gH6PJdrrotWDY5GkrNQyXprwa9FWsKFT2jzDe63"
+  ]
  }
 }

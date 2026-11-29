@@ -2325,3 +2325,25 @@
 {"name": "paperv3.close", "ts": 1795914802, "n": 1, "detail": "NVIDIA CAT MAX_HOLD", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1795914838, "n": 404, "detail": "404 rows, universe 249, 18 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1795914838, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1795942428, "n": 1, "detail": "F3x4Nd6WwM5ED8gsR5y6xg7w", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795942430, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1795942431, "n": 1, "detail": "2H4Z7WVbntfhaiy2RH1UtcaS", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795942431, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795942432, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795942434, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795942434, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795942434, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1795942436, "n": 1, "detail": "9MwbpjyV3nt1rBm8EiqtJzbZ", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795942437, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1795942437, "n": 1, "detail": "Ahou4gH6PJdrrotWDY5GkrNQ", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795942438, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795942438, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795942440, "n": 9, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1795942440, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1795942452, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1795942452, "n": 12, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1795942452, "n": 1, "detail": "Grok AI MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1795942452, "n": 1, "detail": "CEO MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1795942453, "n": 1, "detail": "morning MAX_HOLD", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1795942499, "n": 403, "detail": "403 rows, universe 262, 22 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1795942499, "n": 33, "detail": "read=7 controlled=2 stale=0", "origin": "scheduled"}
