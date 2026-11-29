@@ -2309,3 +2309,19 @@
 {"name": "paperv3.close", "ts": 1795895938, "n": 1, "detail": "PMUP NO_SELL_ROUTE", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1795895967, "n": 381, "detail": "381 rows, universe 238, 18 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1795895968, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1795914787, "n": 1, "detail": "DkNQA6VxeZtx8kFwES18bVbF", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795914788, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795914788, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795914789, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795914791, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795914791, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795914794, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1795914794, "n": 8, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1795914794, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1795914801, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1795914801, "n": 11, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1795914802, "n": 1, "detail": "MOONDOGE MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1795914802, "n": 1, "detail": "Slingoor MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1795914802, "n": 1, "detail": "NVIDIA CAT MAX_HOLD", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1795914838, "n": 404, "detail": "404 rows, universe 249, 18 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1795914838, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
