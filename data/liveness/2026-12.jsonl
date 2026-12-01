@@ -1,0 +1,20 @@
+{"name": "scan.observations", "ts": 1796107878, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796107880, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796107881, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796107884, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1796107886, "n": 1, "detail": "24PQvpK3bvzn9sdnkp6y8zd1", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796107887, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1796107888, "n": 1, "detail": "BfdLZLkreoUwQDNS5S3Y2EBE", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796107889, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796107890, "n": 4, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1796107890, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1796107905, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1796107905, "n": 11, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1796107906, "n": 1, "detail": "RSI MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1796107906, "n": 1, "detail": "KINDA MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1796107907, "n": 1, "detail": "Coin MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1796107907, "n": 1, "detail": "‮NERIS MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1796107907, "n": 1, "detail": "奶蛙 MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1796107908, "n": 1, "detail": "BLIM NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1796107959, "n": 384, "detail": "384 rows, universe 252, 21 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1796107959, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
