@@ -9,10 +9,10 @@
   "added_vol_h1": 107849.83,
   "added_liq": 83907.92,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 46249.0,
-  "last_vol_h1": 107849.83,
-  "peak_fdv": 46249.0
+  "checks": 1,
+  "last_fdv": 46267.0,
+  "last_vol_h1": null,
+  "peak_fdv": 46267.0
  },
  "BMMA8gv7KCGXyuWmdf8zrtREUr1rwrpgVoqeP9B8moon": {
   "contract": "BMMA8gv7KCGXyuWmdf8zrtREUr1rwrpgVoqeP9B8moon",
@@ -24,9 +24,24 @@
   "added_vol_h1": 16240.19,
   "added_liq": 98824.86,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 55797.0,
-  "last_vol_h1": 16240.19,
+  "checks": 1,
+  "last_fdv": 23636.0,
+  "last_vol_h1": null,
   "peak_fdv": 55797.0
+ },
+ "FpAb9KMDfrPEoNTrtvJa1PwmctHcXtURFefpqRW5XVgN": {
+  "contract": "FpAb9KMDfrPEoNTrtvJa1PwmctHcXtURFefpqRW5XVgN",
+  "pair": "Hf8onu3YNzHa6D3J7w3Doemgj8urC2aQ3Nj9cdJ9zzpk",
+  "symbol": "WBH",
+  "network": "solana",
+  "added_ts": 1796183462,
+  "added_fdv": 51472.0,
+  "added_vol_h1": 137.07,
+  "added_liq": 3607.63,
+  "added_venue": "amm",
+  "checks": 0,
+  "last_fdv": 51472.0,
+  "last_vol_h1": 137.07,
+  "peak_fdv": 51472.0
  }
 }

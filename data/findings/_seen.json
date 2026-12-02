@@ -21868,5 +21868,21 @@
   "keys": [
    "BfdLZLkreoUwQDNS5S3Y2EBEN1hLPN96HshE9cTLfp6U"
   ]
+ },
+ "scanner-hit:uqzigwudncsqgsqwibacbzbygipelhwtjjubr": {
+  "first_seen": "2026-12-02T03:51:11+00:00",
+  "count": 1,
+  "example": "scanner-hit: 7uQZ4igWUdnCsQGsq71wibAcBzBYG7iP7eLhwTJj9ubr",
+  "keys": [
+   "7uQZ4igWUdnCsQGsq71wibAcBzBYG7iP7eLhwTJj9ubr"
+  ]
+ },
+ "scanner-hit:czgndcnwtuhcfagnahdkeapbkuiiqjzygwoopump": {
+  "first_seen": "2026-12-02T03:51:12+00:00",
+  "count": 1,
+  "example": "scanner-hit: CZG867nDcnwTUHcfAgnahdkeaPbkuiiqjZYgWoo1pump",
+  "keys": [
+   "CZG867nDcnwTUHcfAgnahdkeaPbkuiiqjZYgWoo1pump"
+  ]
  }
 }
