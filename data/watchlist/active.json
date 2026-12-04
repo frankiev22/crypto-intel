@@ -1,19 +1,4 @@
 {
- "8KbukJ4WYzkAiiAt8ENgoxuXhpWSmGxTFvjywZH2dVKJ": {
-  "contract": "8KbukJ4WYzkAiiAt8ENgoxuXhpWSmGxTFvjywZH2dVKJ",
-  "pair": "BigZCaBGWVVQTiWkTTidUafzU4yiwGcwhnWEUcZVPy1E",
-  "symbol": "SI",
-  "network": "solana",
-  "added_ts": 1796359140,
-  "added_fdv": 46535.0,
-  "added_vol_h1": 58818.78,
-  "added_liq": 15236.85,
-  "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 46535.0,
-  "last_vol_h1": 58818.78,
-  "peak_fdv": 46535.0
- },
  "AhPQNa67hf1XtrDZhZwj2CMdFZnegfDmxhPvuE1pzsda": {
   "contract": "AhPQNa67hf1XtrDZhZwj2CMdFZnegfDmxhPvuE1pzsda",
   "pair": "3RppbuNZZrusrD939cnuhSPnvdLFndfEsSkivKMnqebg",
@@ -24,24 +9,24 @@
   "added_vol_h1": 0.12,
   "added_liq": 0.03,
   "added_venue": "amm",
-  "checks": 0,
+  "checks": 1,
   "last_fdv": 65092.0,
-  "last_vol_h1": 0.12,
+  "last_vol_h1": null,
   "peak_fdv": 65092.0
  },
- "BYmhyDpPZ73Y9Ara1f6uiSy9zQDPLvB7wiiWHkjfmfa": {
-  "contract": "BYmhyDpPZ73Y9Ara1f6uiSy9zQDPLvB7wiiWHkjfmfa",
-  "pair": "8ZM5eiw8PN867mAfeHEB3ancyp3JJTBYYt9r76NyydVi",
-  "symbol": "ELON",
+ "J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump": {
+  "contract": "J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump",
+  "pair": "4rCiBBc1ZmeKWxMmfXYsPYBNFKpJMPTRMiQF966WYEAe",
+  "symbol": "Cutebob",
   "network": "solana",
-  "added_ts": 1796359145,
-  "added_fdv": 53619.0,
-  "added_vol_h1": 290382.66,
-  "added_liq": 96938.94,
+  "added_ts": 1796392712,
+  "added_fdv": 55727.0,
+  "added_vol_h1": 53454.71,
+  "added_liq": 15580.34,
   "added_venue": "amm",
   "checks": 0,
-  "last_fdv": 53619.0,
-  "last_vol_h1": 290382.66,
-  "peak_fdv": 53619.0
+  "last_fdv": 55727.0,
+  "last_vol_h1": 53454.71,
+  "peak_fdv": 55727.0
  }
 }
