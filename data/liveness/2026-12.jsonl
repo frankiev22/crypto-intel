@@ -117,3 +117,21 @@
 {"name": "paperv3.close", "ts": 1796421493, "n": 1, "detail": "SAFU NO_SELL_ROUTE", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1796421528, "n": 407, "detail": "407 rows, universe 277, 19 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1796421528, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796441774, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796441774, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1796441775, "n": 1, "detail": "DBExmgQ2Dw51WYe3QEyFN8Xs", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796441775, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796441777, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796441777, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796441778, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796441779, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796441780, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1796441780, "n": 1, "detail": "aT2ShhAPpgtwzrbHJDBijEhw", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796441781, "n": 5, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1796441781, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1796441788, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "milestone.graduated", "ts": 1796441789, "n": 1, "detail": "graduated EnZZewYrQvu72QE9wtrmsoJLrBza7E5mNPpdAwrFaPNV", "origin": "scheduled"}
+{"name": "milestone.graduated", "ts": 1796441789, "n": 1, "detail": "graduated GEmnGSfPhELCaw35kzNeyByvwhMACCdouAZZQYqmffdT", "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1796441789, "n": 9, "detail": null, "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1796441817, "n": 369, "detail": "369 rows, universe 276, 20 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1796441817, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}

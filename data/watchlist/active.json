@@ -9,39 +9,9 @@
   "added_vol_h1": 0.12,
   "added_liq": 0.03,
   "added_venue": "amm",
-  "checks": 2,
+  "checks": 3,
   "last_fdv": 65092.0,
   "last_vol_h1": null,
   "peak_fdv": 65092.0
- },
- "EnZZewYrQvu72QE9wtrmsoJLrBza7E5mNPpdAwrFaPNV": {
-  "contract": "EnZZewYrQvu72QE9wtrmsoJLrBza7E5mNPpdAwrFaPNV",
-  "pair": "7vFa6pDdVTtNaryMyy9vsmUK5gKaEShDXZChYoN8ATfN",
-  "symbol": "P2Q",
-  "network": "solana",
-  "added_ts": 1796421473,
-  "added_fdv": 60704.0,
-  "added_vol_h1": 39896.94,
-  "added_liq": 11854.65,
-  "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 60704.0,
-  "last_vol_h1": 39896.94,
-  "peak_fdv": 60704.0
- },
- "GEmnGSfPhELCaw35kzNeyByvwhMACCdouAZZQYqmffdT": {
-  "contract": "GEmnGSfPhELCaw35kzNeyByvwhMACCdouAZZQYqmffdT",
-  "pair": "9VPhetozr1n3xfT9mjDuxGDKhEXBXzSAAq8WUhCLUBYY",
-  "symbol": "OPCAT",
-  "network": "solana",
-  "added_ts": 1796421478,
-  "added_fdv": 51913.0,
-  "added_vol_h1": 31951.0,
-  "added_liq": 19944.15,
-  "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 51913.0,
-  "last_vol_h1": 31951.0,
-  "peak_fdv": 51913.0
  }
 }
