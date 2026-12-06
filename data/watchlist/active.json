@@ -9,10 +9,10 @@
   "added_vol_h1": 61952.0,
   "added_liq": 93546.8,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 52173.0,
-  "last_vol_h1": 61952.0,
-  "peak_fdv": 52173.0
+  "checks": 1,
+  "last_fdv": 63706.0,
+  "last_vol_h1": null,
+  "peak_fdv": 63706.0
  },
  "Qcn998nK3PNVDV1x1oVtvHWDGTPbwiDnY4vesXKvCWR": {
   "contract": "Qcn998nK3PNVDV1x1oVtvHWDGTPbwiDnY4vesXKvCWR",
@@ -24,9 +24,24 @@
   "added_vol_h1": 949.07,
   "added_liq": 1293.49,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 50993.0,
-  "last_vol_h1": 949.07,
+  "checks": 1,
+  "last_fdv": null,
+  "last_vol_h1": null,
   "peak_fdv": 50993.0
+ },
+ "AA8p7kQBNbT16cc3TG3CrYpaZ7rVdyiPDvrwmZjFZ1ad": {
+  "contract": "AA8p7kQBNbT16cc3TG3CrYpaZ7rVdyiPDvrwmZjFZ1ad",
+  "pair": "8VjACLDd5PD7UnEh8jxKtzvhLYwJZ1fvKVSZXSto5K5y",
+  "symbol": "🐸土豪蛙",
+  "network": "solana",
+  "added_ts": 1796553415,
+  "added_fdv": 59170.0,
+  "added_vol_h1": 5124.37,
+  "added_liq": 0.0,
+  "added_venue": "amm",
+  "checks": 0,
+  "last_fdv": 59170.0,
+  "last_vol_h1": 5124.37,
+  "peak_fdv": 59170.0
  }
 }
