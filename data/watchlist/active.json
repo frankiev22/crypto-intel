@@ -9,7 +9,7 @@
   "added_vol_h1": 61952.0,
   "added_liq": 93546.8,
   "added_venue": "amm",
-  "checks": 2,
+  "checks": 3,
   "last_fdv": 63706.0,
   "last_vol_h1": null,
   "peak_fdv": 63706.0
@@ -24,7 +24,7 @@
   "added_vol_h1": 949.07,
   "added_liq": 1293.49,
   "added_venue": "amm",
-  "checks": 2,
+  "checks": 3,
   "last_fdv": null,
   "last_vol_h1": null,
   "peak_fdv": 50993.0
@@ -39,9 +39,24 @@
   "added_vol_h1": 169.29,
   "added_liq": 1288.32,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 48351.0,
-  "last_vol_h1": 169.29,
+  "checks": 1,
+  "last_fdv": null,
+  "last_vol_h1": null,
   "peak_fdv": 48351.0
+ },
+ "GenSmosukNRBzEv1BQvZKs3Jbe2FdB26AyDr2FVJmoon": {
+  "contract": "GenSmosukNRBzEv1BQvZKs3Jbe2FdB26AyDr2FVJmoon",
+  "pair": "3d3aDPCQLoRpXCqDTMNCvws2N5GqChyYiWa5CdT9rQyA",
+  "symbol": "BEHCEL",
+  "network": "solana",
+  "added_ts": 1796605740,
+  "added_fdv": 54079.0,
+  "added_vol_h1": 24166.0,
+  "added_liq": 87369.6,
+  "added_venue": "amm",
+  "checks": 0,
+  "last_fdv": 54079.0,
+  "last_vol_h1": 24166.0,
+  "peak_fdv": 54079.0
  }
 }
