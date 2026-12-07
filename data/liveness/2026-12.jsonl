@@ -251,3 +251,25 @@
 {"name": "paperv3.sweep", "ts": 1796605752, "n": 11, "detail": null, "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1796605782, "n": 387, "detail": "387 rows, universe 275, 20 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1796605782, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1796637494, "n": 1, "detail": "GcLpqAhBhfqkRn1B1CkMMV3s", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796637496, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1796637497, "n": 1, "detail": "DaPqFPCfn4tJGsYEJdWucNnn", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796637497, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796637498, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796637500, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796637501, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796637501, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796637503, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1796637503, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1796637503, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1796637510, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1796637511, "n": 13, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1796637511, "n": 1, "detail": "QI MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1796637512, "n": 1, "detail": "LAST5 MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1796637512, "n": 1, "detail": "🍭超级棒棒糖 MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1796637512, "n": 1, "detail": "ACR MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1796637513, "n": 1, "detail": "Suntost MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1796637513, "n": 1, "detail": "STRKT MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1796637514, "n": 1, "detail": "USDC NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1796637575, "n": 390, "detail": "390 rows, universe 236, 22 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1796637575, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
