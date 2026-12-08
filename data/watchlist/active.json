@@ -1,19 +1,4 @@
 {
- "GenSmosukNRBzEv1BQvZKs3Jbe2FdB26AyDr2FVJmoon": {
-  "contract": "GenSmosukNRBzEv1BQvZKs3Jbe2FdB26AyDr2FVJmoon",
-  "pair": "3d3aDPCQLoRpXCqDTMNCvws2N5GqChyYiWa5CdT9rQyA",
-  "symbol": "BEHCEL",
-  "network": "solana",
-  "added_ts": 1796605740,
-  "added_fdv": 54079.0,
-  "added_vol_h1": 24166.0,
-  "added_liq": 87369.6,
-  "added_venue": "amm",
-  "checks": 2,
-  "last_fdv": 32803.0,
-  "last_vol_h1": null,
-  "peak_fdv": 54079.0
- },
  "56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ": {
   "contract": "56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ",
   "pair": "8dumesGvrRobmfWFCi1PvBmzkiQKiK1twT3ivsZx6MCv",
@@ -24,10 +9,10 @@
   "added_vol_h1": 97.6,
   "added_liq": 118.76,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 63907.0,
-  "last_vol_h1": 97.6,
-  "peak_fdv": 63907.0
+  "checks": 1,
+  "last_fdv": 66445.0,
+  "last_vol_h1": null,
+  "peak_fdv": 66445.0
  },
  "F6kvRBurs2qHncy29j4NwY6PCg2SFKZfu7Jia9bcx6Du": {
   "contract": "F6kvRBurs2qHncy29j4NwY6PCg2SFKZfu7Jia9bcx6Du",
@@ -39,9 +24,9 @@
   "added_vol_h1": 3552.33,
   "added_liq": 1315.6,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 60761.0,
-  "last_vol_h1": 3552.33,
+  "checks": 1,
+  "last_fdv": null,
+  "last_vol_h1": null,
   "peak_fdv": 60761.0
  },
  "5wXkPZqYwnAGUiMjrT96XkV2jM3Lx8vSZiwKDCSjEFNC": {
@@ -54,9 +39,9 @@
   "added_vol_h1": 3292.2,
   "added_liq": 1985.16,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 51676.0,
-  "last_vol_h1": 3292.2,
+  "checks": 1,
+  "last_fdv": null,
+  "last_vol_h1": null,
   "peak_fdv": 51676.0
  },
  "3EuFTAid2dVEuX7kf39fQyDgSFnpSETx6P2EW9Lr2E5F": {
@@ -69,24 +54,24 @@
   "added_vol_h1": 0.02,
   "added_liq": 0.0,
   "added_venue": "amm",
-  "checks": 0,
+  "checks": 1,
   "last_fdv": 66111.0,
-  "last_vol_h1": 0.02,
+  "last_vol_h1": null,
   "peak_fdv": 66111.0
  },
- "ANLLso18TVPLXERx3x1efBGDj7CaTF5nTLa9sQxxk9c3": {
-  "contract": "ANLLso18TVPLXERx3x1efBGDj7CaTF5nTLa9sQxxk9c3",
-  "pair": "HCCXi52qKyCACC5VVEEdCKmgS3yaJCfgsB9viuQvbdDG",
-  "symbol": "ARS",
+ "AGyZXFpmVzmB3Su6pRPaadx6ATpmsA8ENjgEhcW1LDSp": {
+  "contract": "AGyZXFpmVzmB3Su6pRPaadx6ATpmsA8ENjgEhcW1LDSp",
+  "pair": "FyhKM9rdmi5cEj6CSq7GTsGNYuj6GgVA2yUtsJoen8Zz",
+  "symbol": "GRINDOOR",
   "network": "solana",
-  "added_ts": 1796687221,
-  "added_fdv": 67784.0,
-  "added_vol_h1": 71563.52,
-  "added_liq": 17286.78,
-  "added_venue": "amm",
+  "added_ts": 1796719294,
+  "added_fdv": 63185.06,
+  "added_vol_h1": 1970.94,
+  "added_liq": 0.0,
+  "added_venue": "bonding_curve",
   "checks": 0,
-  "last_fdv": 67784.0,
-  "last_vol_h1": 71563.52,
-  "peak_fdv": 67784.0
+  "last_fdv": 63185.06,
+  "last_vol_h1": 1970.94,
+  "peak_fdv": 63185.06
  }
 }
