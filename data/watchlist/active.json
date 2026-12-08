@@ -9,7 +9,7 @@
   "added_vol_h1": 97.6,
   "added_liq": 118.76,
   "added_venue": "amm",
-  "checks": 1,
+  "checks": 2,
   "last_fdv": 66445.0,
   "last_vol_h1": null,
   "peak_fdv": 66445.0
@@ -24,7 +24,7 @@
   "added_vol_h1": 3552.33,
   "added_liq": 1315.6,
   "added_venue": "amm",
-  "checks": 1,
+  "checks": 2,
   "last_fdv": null,
   "last_vol_h1": null,
   "peak_fdv": 60761.0
@@ -39,7 +39,7 @@
   "added_vol_h1": 3292.2,
   "added_liq": 1985.16,
   "added_venue": "amm",
-  "checks": 1,
+  "checks": 2,
   "last_fdv": null,
   "last_vol_h1": null,
   "peak_fdv": 51676.0
@@ -54,7 +54,7 @@
   "added_vol_h1": 0.02,
   "added_liq": 0.0,
   "added_venue": "amm",
-  "checks": 1,
+  "checks": 2,
   "last_fdv": 66111.0,
   "last_vol_h1": null,
   "peak_fdv": 66111.0
@@ -69,9 +69,24 @@
   "added_vol_h1": 1970.94,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
+  "checks": 1,
+  "last_fdv": 64022.83,
+  "last_vol_h1": null,
+  "peak_fdv": 64022.83
+ },
+ "HVcWLVrFWXJTZGGgTueFYEQk1YwPcrPfZiVVyuBRrLzw": {
+  "contract": "HVcWLVrFWXJTZGGgTueFYEQk1YwPcrPfZiVVyuBRrLzw",
+  "pair": "88thWDVMmQ7LMzXGQArfMofDrdKAbNmkpv9WaeHW3fKC",
+  "symbol": "SATINU",
+  "network": "solana",
+  "added_ts": 1796763467,
+  "added_fdv": 45167.0,
+  "added_vol_h1": 641.79,
+  "added_liq": 2411.89,
+  "added_venue": "amm",
   "checks": 0,
-  "last_fdv": 63185.06,
-  "last_vol_h1": 1970.94,
-  "peak_fdv": 63185.06
+  "last_fdv": 45167.0,
+  "last_vol_h1": 641.79,
+  "peak_fdv": 45167.0
  }
 }
