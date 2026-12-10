@@ -1,32 +1,32 @@
 {
- "AGyZXFpmVzmB3Su6pRPaadx6ATpmsA8ENjgEhcW1LDSp": {
-  "contract": "AGyZXFpmVzmB3Su6pRPaadx6ATpmsA8ENjgEhcW1LDSp",
-  "pair": "FyhKM9rdmi5cEj6CSq7GTsGNYuj6GgVA2yUtsJoen8Zz",
-  "symbol": "GRINDOOR",
+ "DXsX4RjV6NZHNBMH9H8RwrH7TFP7kWEsJLRz5xUNtkXt": {
+  "contract": "DXsX4RjV6NZHNBMH9H8RwrH7TFP7kWEsJLRz5xUNtkXt",
+  "pair": "4hNG2KyBuCD2k8vi8ddYZEev4HTWwd67BZJurJ2tCStq",
+  "symbol": "AU79",
   "network": "solana",
-  "added_ts": 1796719294,
-  "added_fdv": 63185.06,
-  "added_vol_h1": 1970.94,
-  "added_liq": 0.0,
-  "added_venue": "bonding_curve",
-  "checks": 2,
-  "last_fdv": 64022.83,
-  "last_vol_h1": null,
-  "peak_fdv": 64022.83
- },
- "5oFRNZnQRaLkg6b73JzicuhGtrfwzro1PHPzTkhBpump": {
-  "contract": "5oFRNZnQRaLkg6b73JzicuhGtrfwzro1PHPzTkhBpump",
-  "pair": "DEJcMSUN5cWkyk8QgxFKSrMvRGgdbJAbzAeNZmRAxLpJ",
-  "symbol": "Beigavel",
-  "network": "solana",
-  "added_ts": 1796794676,
-  "added_fdv": 45461.0,
-  "added_vol_h1": 4243.39,
-  "added_liq": 85331.49,
+  "added_ts": 1796891649,
+  "added_fdv": 55665.0,
+  "added_vol_h1": 209562.09,
+  "added_liq": 90182.42,
   "added_venue": "amm",
   "checks": 0,
-  "last_fdv": 45461.0,
-  "last_vol_h1": 4243.39,
-  "peak_fdv": 45461.0
+  "last_fdv": 55665.0,
+  "last_vol_h1": 209562.09,
+  "peak_fdv": 55665.0
+ },
+ "DzWYHmp3rRR1QofCMVTktXpxUU6mxjpn8XKVuimQY4An": {
+  "contract": "DzWYHmp3rRR1QofCMVTktXpxUU6mxjpn8XKVuimQY4An",
+  "pair": "GpbGSCu7iGKN7DW43s2bhW7CDXdzhLANcVAHy2q6fE98",
+  "symbol": "NEURABOOK",
+  "network": "solana",
+  "added_ts": 1796891651,
+  "added_fdv": 46925.0,
+  "added_vol_h1": 54137.81,
+  "added_liq": 14036.83,
+  "added_venue": "amm",
+  "checks": 0,
+  "last_fdv": 46925.0,
+  "last_vol_h1": 54137.81,
+  "peak_fdv": 46925.0
  }
 }
