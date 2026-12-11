@@ -1,32 +1,32 @@
 {
- "DXsX4RjV6NZHNBMH9H8RwrH7TFP7kWEsJLRz5xUNtkXt": {
-  "contract": "DXsX4RjV6NZHNBMH9H8RwrH7TFP7kWEsJLRz5xUNtkXt",
-  "pair": "4hNG2KyBuCD2k8vi8ddYZEev4HTWwd67BZJurJ2tCStq",
-  "symbol": "AU79",
+ "5BLwDq1TPw9sSLzZW1Ua5tipnA3veSNyqJ5ZGpRbkj2q": {
+  "contract": "5BLwDq1TPw9sSLzZW1Ua5tipnA3veSNyqJ5ZGpRbkj2q",
+  "pair": "7h8GV4v981aSaJAcst9FWCtUnLkwaiN2VwAH788wR6wm",
+  "symbol": "FOOLCOIN",
   "network": "solana",
-  "added_ts": 1796891649,
-  "added_fdv": 55665.0,
-  "added_vol_h1": 209562.09,
-  "added_liq": 90182.42,
+  "added_ts": 1797012107,
+  "added_fdv": 61848.0,
+  "added_vol_h1": 38369.31,
+  "added_liq": 15531.46,
   "added_venue": "amm",
   "checks": 0,
-  "last_fdv": 55665.0,
-  "last_vol_h1": 209562.09,
-  "peak_fdv": 55665.0
+  "last_fdv": 61848.0,
+  "last_vol_h1": 38369.31,
+  "peak_fdv": 61848.0
  },
- "DzWYHmp3rRR1QofCMVTktXpxUU6mxjpn8XKVuimQY4An": {
-  "contract": "DzWYHmp3rRR1QofCMVTktXpxUU6mxjpn8XKVuimQY4An",
-  "pair": "GpbGSCu7iGKN7DW43s2bhW7CDXdzhLANcVAHy2q6fE98",
-  "symbol": "NEURABOOK",
+ "5Sd71nAFkbjVvSkYw99VsWL8z51YJMRM9z5t3MgG3cdD": {
+  "contract": "5Sd71nAFkbjVvSkYw99VsWL8z51YJMRM9z5t3MgG3cdD",
+  "pair": "4qtAs6U24QnooHWjDtMMcZQWZyW9wVgtpV6x6E9PsoY1",
+  "symbol": "Q=EEF",
   "network": "solana",
-  "added_ts": 1796891651,
-  "added_fdv": 46925.0,
-  "added_vol_h1": 54137.81,
-  "added_liq": 14036.83,
+  "added_ts": 1797012111,
+  "added_fdv": 55379.0,
+  "added_vol_h1": 70419.58,
+  "added_liq": 14786.63,
   "added_venue": "amm",
   "checks": 0,
-  "last_fdv": 46925.0,
-  "last_vol_h1": 54137.81,
-  "peak_fdv": 46925.0
+  "last_fdv": 55379.0,
+  "last_vol_h1": 70419.58,
+  "peak_fdv": 55379.0
  }
 }

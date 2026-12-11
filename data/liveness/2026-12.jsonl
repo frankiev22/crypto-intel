@@ -412,3 +412,25 @@
 {"name": "paperv3.close", "ts": 1796954365, "n": 1, "detail": "NEURABOOK NO_SELL_ROUTE", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1796954430, "n": 399, "detail": "399 rows, universe 264, 20 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1796954431, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797012108, "n": 1, "detail": "5BLwDq1TPw9sSLzZW1Ua5tip", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797012110, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797012113, "n": 1, "detail": "5Sd71nAFkbjVvSkYw99VsWL8", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797012113, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797012114, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797012116, "n": 1, "detail": "6jHK9vduJLZbmCA1SdgNHx3k", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797012117, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797012118, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797012119, "n": 1, "detail": "Aj955QzgakmQfUUMAMcu9yHb", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797012120, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797012122, "n": 1, "detail": "HoFjG92iBxLt6HCjtHcHZzGk", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797012122, "n": 2, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1797012122, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1797012139, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1797012139, "n": 13, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797012139, "n": 1, "detail": "NEURABOOK MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797012140, "n": 1, "detail": "Virus🦠 MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797012140, "n": 1, "detail": "NEURABOOK MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797012141, "n": 1, "detail": "NEURABOOK MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797012141, "n": 1, "detail": "Pablo MAX_HOLD", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1797012196, "n": 384, "detail": "384 rows, universe 235, 22 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1797012197, "n": 33, "detail": "read=7 controlled=2 stale=0", "origin": "scheduled"}
