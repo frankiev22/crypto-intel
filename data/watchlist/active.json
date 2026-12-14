@@ -9,9 +9,9 @@
   "added_vol_h1": 410.49,
   "added_liq": 1228.06,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 46962.0,
-  "last_vol_h1": 410.49,
+  "checks": 1,
+  "last_fdv": null,
+  "last_vol_h1": null,
   "peak_fdv": 46962.0
  },
  "uBZSNYvEvhW4GvM2cvnkQ5eSKkua4Bbq58AiXunkWAX": {
@@ -24,9 +24,24 @@
   "added_vol_h1": 1001.6,
   "added_liq": 1420.48,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 62720.0,
-  "last_vol_h1": 1001.6,
+  "checks": 1,
+  "last_fdv": null,
+  "last_vol_h1": null,
   "peak_fdv": 62720.0
+ },
+ "CBCgyQphostZhbxRZjvZn8YnZZptZtN5rbKMMjjZDwKw": {
+  "contract": "CBCgyQphostZhbxRZjvZn8YnZZptZtN5rbKMMjjZDwKw",
+  "pair": "4bNuY4BF5Ne3rXsFR3sEDsRayZtyjpurnLSa9sHxzUDG",
+  "symbol": "PENCH",
+  "network": "solana",
+  "added_ts": 1797226670,
+  "added_fdv": 45638.0,
+  "added_vol_h1": 0.16,
+  "added_liq": 0.21,
+  "added_venue": "amm",
+  "checks": 0,
+  "last_fdv": 45638.0,
+  "last_vol_h1": 0.16,
+  "peak_fdv": 45638.0
  }
 }

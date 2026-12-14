@@ -496,3 +496,24 @@
 {"name": "paperv3.close", "ts": 1797174023, "n": 1, "detail": "FLOOR NO_SELL_ROUTE", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1797174073, "n": 377, "detail": "377 rows, universe 254, 19 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1797174073, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797226666, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797226667, "n": 1, "detail": "GubrojBFveAxm2Wr8dCBmBVE", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797226668, "n": 1, "detail": "CBCgyQphostZhbxRZjvZn8Yn", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797226668, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797226668, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797226670, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797226671, "n": 1, "detail": "GN3QQtxSddaYNWnouPzujCzz", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797226671, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797226672, "n": 1, "detail": "Akjw53SFPuwrRmXVqxyZT96r", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797226672, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797226674, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797226674, "n": 8, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1797226674, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1797226688, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1797226688, "n": 11, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797226689, "n": 1, "detail": "CI MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797226689, "n": 1, "detail": "我羊你啊 MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797226689, "n": 1, "detail": "NEX Ai NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797226689, "n": 1, "detail": "MemeCode NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1797226737, "n": 384, "detail": "384 rows, universe 234, 21 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1797226738, "n": 33, "detail": "read=7 controlled=2 stale=0", "origin": "scheduled"}
