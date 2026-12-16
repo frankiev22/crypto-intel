@@ -285,8 +285,8 @@
    "transfer_fee_bps": 300
   },
   "CdhZy8wrRxNxoV8HtoByXKN7mvS46avtuZ1b39tKfx7": {
-   "checked_at": "2026-12-15T17:03:14Z",
-   "checked_ts": 1797354194.8416424,
+   "checked_at": "2026-12-16T18:54:48Z",
+   "checked_ts": 1797447288.2917557,
    "default_account_state": null,
    "extension_state": {},
    "extensions": [],
@@ -306,8 +306,8 @@
    "transfer_fee_bps": null
   },
   "CzLTZppPdZtTjyq3WGpHLstoc3GLhu7zH5Zg6xUa6Gv5": {
-   "checked_at": "2026-12-15T17:03:14Z",
-   "checked_ts": 1797354194.8416424,
+   "checked_at": "2026-12-16T18:54:48Z",
+   "checked_ts": 1797447288.2917557,
    "default_account_state": "initialized",
    "extension_state": {
     "confidentialTransferMint": {
@@ -426,8 +426,8 @@
    "transfer_fee_bps": null
   },
   "EDTmJjr4VoV9S8ftCQFt4ZBvmDy9s1tBoiWVrmDApump": {
-   "checked_at": "2026-12-15T17:03:14Z",
-   "checked_ts": 1797354194.8416424,
+   "checked_at": "2026-12-16T18:54:48Z",
+   "checked_ts": 1797447288.2917557,
    "default_account_state": null,
    "extension_state": {
     "metadataPointer": {
@@ -463,8 +463,8 @@
    "transfer_fee_bps": null
   },
   "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
-   "checked_at": "2026-12-15T17:03:14Z",
-   "checked_ts": 1797354194.8416424,
+   "checked_at": "2026-12-16T18:54:48Z",
+   "checked_ts": 1797447288.2917557,
    "default_account_state": null,
    "extension_state": {},
    "extensions": [],
@@ -486,8 +486,8 @@
    "transfer_fee_bps": null
   },
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
-   "checked_at": "2026-12-15T17:03:14Z",
-   "checked_ts": 1797354194.8416424,
+   "checked_at": "2026-12-16T18:54:48Z",
+   "checked_ts": 1797447288.2917557,
    "default_account_state": null,
    "extension_state": {},
    "extensions": [],
@@ -633,8 +633,8 @@
    "transfer_fee_bps": 400
   },
   "So11111111111111111111111111111111111111112": {
-   "checked_at": "2026-12-15T17:03:14Z",
-   "checked_ts": 1797354194.8416424,
+   "checked_at": "2026-12-16T18:54:48Z",
+   "checked_ts": 1797447288.2917557,
    "default_account_state": null,
    "extension_state": {},
    "extensions": [],
@@ -694,28 +694,28 @@
    "transfer_fee_bps": 800
   },
   "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W": {
-   "checked_at": "2026-12-15T17:03:14Z",
-   "checked_ts": 1797354194.8416424,
+   "checked_at": "2026-12-16T18:54:48Z",
+   "checked_ts": 1797447288.2917557,
    "default_account_state": "initialized",
    "extension_state": {
     "confidentialTransferMint": {
      "auditorElgamalPubkey": null,
-     "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+     "authority": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
      "autoApproveNewAccounts": false
     },
     "defaultAccountState": {
      "accountState": "initialized"
     },
     "metadataPointer": {
-     "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+     "authority": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
      "metadataAddress": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W"
     },
     "pausableConfig": {
-     "authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+     "authority": "91XxqBuCppj6vL9zTqjB651Fb6GoNgv2NU4o7aAueZ8c",
      "paused": false
     },
     "permanentDelegate": {
-     "delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq"
+     "delegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC"
     },
     "scaledUiAmountConfig": {
      "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
@@ -728,11 +728,11 @@
      "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
      "name": "SP500 xStock",
      "symbol": "SPYx",
-     "updateAuthority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+     "updateAuthority": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
      "uri": "https://xstocks-metadata.backed.fi/tokens/Solana/SPYx/metadata.json"
     },
     "transferHook": {
-     "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+     "authority": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
      "programId": null
     }
    },
@@ -747,7 +747,7 @@
     "tokenMetadata"
    ],
    "first_seen_at": "2026-09-23T12:38:12Z",
-   "freeze_authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+   "freeze_authority": "91XxqBuCppj6vL9zTqjB651Fb6GoNgv2NU4o7aAueZ8c",
    "is_token_2022": true,
    "issuer_control_is_expected_for": "a regulated tokenised security, which must be able to comply with court orders and sanctions",
    "issuer_controlled": true,
@@ -787,7 +787,7 @@
    "ok": true,
    "powers": [
     "the issuer can FREEZE your account",
-    "the issuer can MOVE your tokens without your signature (delegate 5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq)",
+    "the issuer can MOVE your tokens without your signature (delegate FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC)",
     "the issuer can halt every transfer of this asset",
     "new accounts can be forced to start frozen (it is `initialized` today, so they are not)",
     "a transfer hook CAN be installed, but the slot is empty, so no issuer code runs on a transfer today",
@@ -836,7 +836,7 @@
    "transfer_fee_bps": null
   }
  },
- "built_at": "2026-12-16T08:01:53Z",
+ "built_at": "2026-12-16T18:54:48Z",
  "harvested_from": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "pair_count": 30,
@@ -988,7 +988,7 @@
   ],
   "known": 33,
   "read_ok": 33,
-  "read_this_pass": 0,
+  "read_this_pass": 7,
   "stale_remaining": 0,
   "taxed": 7
  }
