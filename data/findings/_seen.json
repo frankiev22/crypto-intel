@@ -22604,5 +22604,29 @@
   "keys": [
    "AaFNrYhtNiKA8ApJiJ7SUrF7U6M4DdGEJ4HKSXDiuBmN"
   ]
+ },
+ "scanner-hit:rgyujdnufcvspbxgdgjwghyouvxznfpxkcq": {
+  "first_seen": "2026-12-17T07:10:21+00:00",
+  "count": 1,
+  "example": "scanner-hit: 6RgYujDNufcvspbX7GdGJwGHY8o5uv2X3Zn6fPxkc5q2",
+  "keys": [
+   "6RgYujDNufcvspbX7GdGJwGHY8o5uv2X3Zn6fPxkc5q2"
+  ]
+ },
+ "scanner-hit:ohmdbigfhstaqvsxamdqsbnmwnqhhvzjreqwbsph": {
+  "first_seen": "2026-12-17T07:10:21+00:00",
+  "count": 1,
+  "example": "scanner-hit: 8ohmdbiGfhStAqvSX8amdqsB6NmwNq9HhvZJReQwBsPH",
+  "keys": [
+   "8ohmdbiGfhStAqvSX8amdqsB6NmwNq9HhvZJReQwBsPH"
+  ]
+ },
+ "scanner-hit:vijseevltrqoaggvecwkdbpiggkqexocus": {
+  "first_seen": "2026-12-17T07:10:22+00:00",
+  "count": 1,
+  "example": "scanner-hit: 4vi1J5418SeEvLtRq2oAggVECwKDbpigg88kqEXoCus2",
+  "keys": [
+   "4vi1J5418SeEvLtRq2oAggVECwKDbpigg88kqEXoCus2"
+  ]
  }
 }
