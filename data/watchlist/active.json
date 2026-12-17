@@ -9,9 +9,24 @@
   "added_vol_h1": 0.15,
   "added_liq": 0.24,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 58316.0,
-  "last_vol_h1": 0.15,
+  "checks": 1,
+  "last_fdv": 27162.0,
+  "last_vol_h1": null,
   "peak_fdv": 58316.0
+ },
+ "9gKNhwpg32SnREid7rZpsES2bGo8Jw6BPPzfJZhApump": {
+  "contract": "9gKNhwpg32SnREid7rZpsES2bGo8Jw6BPPzfJZhApump",
+  "pair": "ECAQwG3uYysBy6LxohUMJ7DW6snJAtnKbWqbBhBjsnvk",
+  "symbol": "Bproll",
+  "network": "solana",
+  "added_ts": 1797535009,
+  "added_fdv": 47803.0,
+  "added_vol_h1": 8991.28,
+  "added_liq": 77556.5,
+  "added_venue": "amm",
+  "checks": 0,
+  "last_fdv": 47803.0,
+  "last_vol_h1": 8991.28,
+  "peak_fdv": 47803.0
  }
 }
