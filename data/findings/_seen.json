@@ -22572,5 +22572,37 @@
   "keys": [
    "Dj2RwZsUXKeAwyovCAf46wyeitE4eDH9k5JPxiHpPk98"
   ]
+ },
+ "scanner-hit:qwaktzgwfantcipcrrbgtiedjsqxnxipump": {
+  "first_seen": "2026-12-17T00:54:23+00:00",
+  "count": 1,
+  "example": "scanner-hit: q4w4AktZGwf6anTC3iPcRRbgtied5JSQxN95Xi6pump",
+  "keys": [
+   "q4w4AktZGwf6anTC3iPcRRbgtied5JSQxN95Xi6pump"
+  ]
+ },
+ "scanner-hit:ntirqltgsoxtlgzqqeyvbfzbgxxyfyqbumpump": {
+  "first_seen": "2026-12-17T00:54:24+00:00",
+  "count": 1,
+  "example": "scanner-hit: nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump",
+  "keys": [
+   "nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump"
+  ]
+ },
+ "scanner-hit:lqdvriyipypkcwipsmujbwrpdbnjawpyve": {
+  "first_seen": "2026-12-17T00:54:24+00:00",
+  "count": 1,
+  "example": "scanner-hit: 3LQD69vRiyipYPk6Cw9iPSM123UJbwR35PdBNJAwpyvE",
+  "keys": [
+   "3LQD69vRiyipYPk6Cw9iPSM123UJbwR35PdBNJAwpyvE"
+  ]
+ },
+ "scanner-hit:aafnryhtnikaapjijsurfumddgejhksxdiubmn": {
+  "first_seen": "2026-12-17T00:54:24+00:00",
+  "count": 1,
+  "example": "scanner-hit: AaFNrYhtNiKA8ApJiJ7SUrF7U6M4DdGEJ4HKSXDiuBmN",
+  "keys": [
+   "AaFNrYhtNiKA8ApJiJ7SUrF7U6M4DdGEJ4HKSXDiuBmN"
+  ]
  }
 }

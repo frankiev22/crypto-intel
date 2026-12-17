@@ -612,3 +612,19 @@
 {"name": "paperv3.close", "ts": 1797447219, "n": 1, "detail": "Achi NO_SELL_ROUTE", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1797447288, "n": 381, "detail": "381 rows, universe 220, 20 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1797447288, "n": 33, "detail": "read=7 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797468854, "n": 1, "detail": "q4w4AktZGwf6anTC3iPcRRbg", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797468856, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797468856, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797468859, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797468862, "n": 1, "detail": "3LQD69vRiyipYPk6Cw9iPSM1", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797468862, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797468863, "n": 1, "detail": "AaFNrYhtNiKA8ApJiJ7SUrF7", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797468863, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797468863, "n": 5, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1797468863, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1797468876, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1797468876, "n": 13, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797468876, "n": 1, "detail": "MCU TARGET", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797468877, "n": 1, "detail": "RESET NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1797468918, "n": 386, "detail": "386 rows, universe 235, 23 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1797468919, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
