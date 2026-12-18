@@ -9,25 +9,10 @@
   "added_vol_h1": 0.15,
   "added_liq": 0.24,
   "added_venue": "amm",
-  "checks": 2,
+  "checks": 3,
   "last_fdv": 27162.0,
   "last_vol_h1": null,
   "peak_fdv": 58316.0
- },
- "EVRAUMggMgrPfzmadJLt12tWpvopCSSfQgofQfGpump": {
-  "contract": "EVRAUMggMgrPfzmadJLt12tWpvopCSSfQgofQfGpump",
-  "pair": "H8aHSz1EHcA6uLTTRXWfYkaK18DxcGbH5Symt7adDBfr",
-  "symbol": "WRAPPED",
-  "network": "solana",
-  "added_ts": 1797548113,
-  "added_fdv": 63969.0,
-  "added_vol_h1": 86781.68,
-  "added_liq": 15974.54,
-  "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 63969.0,
-  "last_vol_h1": 86781.68,
-  "peak_fdv": 63969.0
  },
  "Gs2LvPvn1gZJRoWZTn4vQLKUkPrQZmMfZHoHoBmMWczL": {
   "contract": "Gs2LvPvn1gZJRoWZTn4vQLKUkPrQZmMfZHoHoBmMWczL",
@@ -39,9 +24,9 @@
   "added_vol_h1": 60995.83,
   "added_liq": 16279.25,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 62352.0,
-  "last_vol_h1": 60995.83,
-  "peak_fdv": 62352.0
+  "checks": 1,
+  "last_fdv": 66596.0,
+  "last_vol_h1": null,
+  "peak_fdv": 66596.0
  }
 }
