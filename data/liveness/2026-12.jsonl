@@ -835,3 +835,21 @@
 {"name": "paperv3.close", "ts": 1797669076, "n": 1, "detail": "SONIA NO_SELL_ROUTE", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1797669138, "n": 397, "detail": "397 rows, universe 244, 21 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1797669138, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797690989, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797690991, "n": 1, "detail": "4F1kN7T5bniKvrhoKVRMTqnU", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797690991, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797690991, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797690994, "n": 1, "detail": "EtJ5uvawvmTbyVY2wtAGUzD5", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797690994, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797690995, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797690996, "n": 1, "detail": "8iYn9QY33oeguxTiByPx272q", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797690997, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797690999, "n": 1, "detail": "Gj8dipteT69zgRAzLuU5Yj1h", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797690999, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797690999, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1797690999, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1797691013, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1797691014, "n": 18, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797691015, "n": 1, "detail": "XMASBALL NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1797691051, "n": 389, "detail": "389 rows, universe 250, 19 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1797691051, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}

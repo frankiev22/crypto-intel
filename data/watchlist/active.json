@@ -9,7 +9,7 @@
   "added_vol_h1": 416.6,
   "added_liq": 1372.85,
   "added_venue": "amm",
-  "checks": 3,
+  "checks": 4,
   "last_fdv": null,
   "last_vol_h1": null,
   "peak_fdv": 54102.0
@@ -24,9 +24,24 @@
   "added_vol_h1": 597.53,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 2,
+  "checks": 3,
   "last_fdv": 62308.05,
   "last_vol_h1": null,
   "peak_fdv": 62308.05
+ },
+ "Gj8dipteT69zgRAzLuU5Yj1hLHSpMkrVU9MTXHAxtNAn": {
+  "contract": "Gj8dipteT69zgRAzLuU5Yj1hLHSpMkrVU9MTXHAxtNAn",
+  "pair": "EgWGgfJazEAyAtVfCzK6s3XEoPHtUJDfAs7poY6kQNUk",
+  "symbol": "PQAI",
+  "network": "solana",
+  "added_ts": 1797690998,
+  "added_fdv": 45610.0,
+  "added_vol_h1": 81277.58,
+  "added_liq": 11176.48,
+  "added_venue": "amm",
+  "checks": 0,
+  "last_fdv": 45610.0,
+  "last_vol_h1": 81277.58,
+  "peak_fdv": 45610.0
  }
 }
