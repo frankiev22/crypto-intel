@@ -9,7 +9,7 @@
   "added_vol_h1": 416.6,
   "added_liq": 1372.85,
   "added_venue": "amm",
-  "checks": 1,
+  "checks": 2,
   "last_fdv": null,
   "last_vol_h1": null,
   "peak_fdv": 54102.0
@@ -24,9 +24,24 @@
   "added_vol_h1": 597.53,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
+  "checks": 1,
+  "last_fdv": 62308.05,
+  "last_vol_h1": null,
+  "peak_fdv": 62308.05
+ },
+ "8oDh6mCbu42tKkhPtKg7WZWT2xUTMFzT2mQp9J7u8Ghw": {
+  "contract": "8oDh6mCbu42tKkhPtKg7WZWT2xUTMFzT2mQp9J7u8Ghw",
+  "pair": "2etUrwJkofDCpvR28CH9HrbTAW7ojWfyeZwhDReppfSp",
+  "symbol": "SONIA",
+  "network": "solana",
+  "added_ts": 1797646960,
+  "added_fdv": 46484.0,
+  "added_vol_h1": 0.16,
+  "added_liq": 0.22,
+  "added_venue": "amm",
   "checks": 0,
-  "last_fdv": 52738.43,
-  "last_vol_h1": 597.53,
-  "peak_fdv": 52738.43
+  "last_fdv": 46484.0,
+  "last_vol_h1": 0.16,
+  "peak_fdv": 46484.0
  }
 }
