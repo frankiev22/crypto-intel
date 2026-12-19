@@ -1,19 +1,4 @@
 {
- "A2eGWeD6guh6adZeFtq6SSjyH8N4uHvkACVkJ4ULcLMP": {
-  "contract": "A2eGWeD6guh6adZeFtq6SSjyH8N4uHvkACVkJ4ULcLMP",
-  "pair": "7aWDfsCJUSkbgvwkpi8n7ng44KFGJoxhBMGEDPHgnKVY",
-  "symbol": "20267",
-  "network": "solana",
-  "added_ts": 1797623539,
-  "added_fdv": 54102.0,
-  "added_vol_h1": 416.6,
-  "added_liq": 1372.85,
-  "added_venue": "amm",
-  "checks": 5,
-  "last_fdv": null,
-  "last_vol_h1": null,
-  "peak_fdv": 54102.0
- },
  "AU3AkGU3X8aDaryRGqWqLhfFYwetMjiq5druupPax72q": {
   "contract": "AU3AkGU3X8aDaryRGqWqLhfFYwetMjiq5druupPax72q",
   "pair": "ZBSkFkUuEDuthufpthBf8ydft3taU1jsTkTTiXtFv9r",
@@ -24,7 +9,7 @@
   "added_vol_h1": 597.53,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 4,
+  "checks": 5,
   "last_fdv": 62308.05,
   "last_vol_h1": null,
   "peak_fdv": 62308.05
@@ -39,9 +24,9 @@
   "added_vol_h1": 2369.2,
   "added_liq": 2688.31,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 55369.0,
-  "last_vol_h1": 2369.2,
+  "checks": 1,
+  "last_fdv": null,
+  "last_vol_h1": null,
   "peak_fdv": 55369.0
  },
  "HwEgarbLRYEjLCdNNRHAYe4aYVupezx1Eg9zXV4UHnv1": {
@@ -54,24 +39,24 @@
   "added_vol_h1": 1198.87,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 0,
-  "last_fdv": 59250.25,
-  "last_vol_h1": 1198.87,
-  "peak_fdv": 59250.25
+  "checks": 1,
+  "last_fdv": 61584.55,
+  "last_vol_h1": null,
+  "peak_fdv": 61584.55
  },
- "4aRdx3XoMjpLpUujst2CVP6PwrvSZWQv1AyGdprZYYAR": {
-  "contract": "4aRdx3XoMjpLpUujst2CVP6PwrvSZWQv1AyGdprZYYAR",
-  "pair": "H2F3RUq8Rn8xP9GSE1WxtznQ8CurQe69HFGNv6UrWUDV",
-  "symbol": "SixM",
+ "8fvZqJL4sLWyc3DoPAL45WMK9j7YSw6u9PyGirFUQH5Q": {
+  "contract": "8fvZqJL4sLWyc3DoPAL45WMK9j7YSw6u9PyGirFUQH5Q",
+  "pair": "7QeupZaZULrnpjeCxeM234ibSgyGVS9Prr1u3XwKqCfH",
+  "symbol": "GAM5",
   "network": "solana",
-  "added_ts": 1797706180,
-  "added_fdv": 50163.0,
-  "added_vol_h1": 27948.45,
-  "added_liq": 20128.46,
+  "added_ts": 1797716824,
+  "added_fdv": 64734.0,
+  "added_vol_h1": 1767.46,
+  "added_liq": 1581.08,
   "added_venue": "amm",
   "checks": 0,
-  "last_fdv": 50163.0,
-  "last_vol_h1": 27948.45,
-  "peak_fdv": 50163.0
+  "last_fdv": 64734.0,
+  "last_vol_h1": 1767.46,
+  "peak_fdv": 64734.0
  }
 }

@@ -22868,5 +22868,13 @@
   "keys": [
    "4aRdx3XoMjpLpUujst2CVP6PwrvSZWQv1AyGdprZYYAR"
   ]
+ },
+ "scanner-hit:pdvlndhmxutbrzidbfxdirjpnqpwfvxwwqmepump": {
+  "first_seen": "2026-12-19T21:47:06+00:00",
+  "count": 1,
+  "example": "scanner-hit: 3PDVLNDHMxUTBRZidbf3X9DiRJ8PNqpWfvXwWQmEpump",
+  "keys": [
+   "3PDVLNDHMxUTBRZidbf3X9DiRJ8PNqpWfvXwWQmEpump"
+  ]
  }
 }
