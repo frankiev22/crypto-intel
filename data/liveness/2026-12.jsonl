@@ -963,3 +963,23 @@
 {"name": "paperv3.close", "ts": 1797782711, "n": 1, "detail": "Glopsicle NO_SELL_ROUTE", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1797782769, "n": 382, "detail": "382 rows, universe 257, 21 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1797782769, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797796742, "n": 1, "detail": "CkRGMAVEsWjbD8Z6e2k2uPkH", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797796743, "n": 1, "detail": "BcKbKky2e9p5V6A9Dd5cHJQm", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797796745, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797796747, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797796747, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797796748, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797796750, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797796750, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797796751, "n": 9, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1797796751, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1797796755, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "milestone.graduated", "ts": 1797796755, "n": 1, "detail": "graduated 7rKmRknEd6yNkTnVXtX9NRDXLi6MUup2fhKfTMki8U4E", "origin": "scheduled"}
+{"name": "milestone.graduated", "ts": 1797796755, "n": 1, "detail": "graduated DJzBSg9nHyyB2Y3jFzfPayhMZ9ErJwnpkW4mjpb2ZKrp", "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1797796755, "n": 15, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797796756, "n": 1, "detail": "JAPAN MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797796756, "n": 1, "detail": "KIN3TIQ NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797796757, "n": 1, "detail": "AgenC TARGET", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797796757, "n": 1, "detail": "CSM NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1797796801, "n": 394, "detail": "394 rows, universe 253, 18 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1797796801, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
