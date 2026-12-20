@@ -892,3 +892,15 @@
 {"name": "paperv3.close", "ts": 1797716837, "n": 1, "detail": "INSTAR TARGET", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1797716897, "n": 389, "detail": "389 rows, universe 241, 20 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1797716897, "n": 33, "detail": "read=7 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797725474, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797725475, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797725476, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797725477, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797725478, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797725478, "n": 7, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1797725478, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1797725483, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1797725483, "n": 15, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797725484, "n": 1, "detail": "TRD MAX_HOLD", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1797725519, "n": 357, "detail": "357 rows, universe 248, 18 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1797725519, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
