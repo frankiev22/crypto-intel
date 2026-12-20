@@ -1,19 +1,4 @@
 {
- "8fvZqJL4sLWyc3DoPAL45WMK9j7YSw6u9PyGirFUQH5Q": {
-  "contract": "8fvZqJL4sLWyc3DoPAL45WMK9j7YSw6u9PyGirFUQH5Q",
-  "pair": "7QeupZaZULrnpjeCxeM234ibSgyGVS9Prr1u3XwKqCfH",
-  "symbol": "GAM5",
-  "network": "solana",
-  "added_ts": 1797716824,
-  "added_fdv": 64734.0,
-  "added_vol_h1": 1767.46,
-  "added_liq": 1581.08,
-  "added_venue": "amm",
-  "checks": 5,
-  "last_fdv": null,
-  "last_vol_h1": null,
-  "peak_fdv": 64734.0
- },
  "HJcMAtuH7DCoUBUFoieXwmdQKRxVrkgbVjy1RSt1tSGN": {
   "contract": "HJcMAtuH7DCoUBUFoieXwmdQKRxVrkgbVjy1RSt1tSGN",
   "pair": "GH4jQtnU5JqTcZt5pQkg2pg6zAhTjhSi9KBTVFM9LrXs",
@@ -24,24 +9,24 @@
   "added_vol_h1": 763.05,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 0,
-  "last_fdv": 51609.03,
-  "last_vol_h1": 763.05,
-  "peak_fdv": 51609.03
+  "checks": 1,
+  "last_fdv": 57184.14,
+  "last_vol_h1": null,
+  "peak_fdv": 57184.14
  },
- "F4qoX5ZnbAmFDRabeUKQbhZfgfe14SrNfJ3HpKYzjwJA": {
-  "contract": "F4qoX5ZnbAmFDRabeUKQbhZfgfe14SrNfJ3HpKYzjwJA",
-  "pair": "3uqseeqUNyFk6SCuUBCdFTqD4ifpMrhWkKYno6Tuds7t",
-  "symbol": "SUPERDOG",
+ "CSBQ2b74VX2K7yPF5jdZZSqmSWSDKrjDeESPXKdEgTrT": {
+  "contract": "CSBQ2b74VX2K7yPF5jdZZSqmSWSDKrjDeESPXKdEgTrT",
+  "pair": "HwN6jrm45RjXU7cDD9CSUEcQ1fSn243D4h5aLSZ4o8Z5",
+  "symbol": "kiti",
   "network": "solana",
-  "added_ts": 1797796750,
-  "added_fdv": 60497.0,
-  "added_vol_h1": 164.85,
-  "added_liq": 2098.52,
-  "added_venue": "amm",
+  "added_ts": 1797809204,
+  "added_fdv": 54201.19,
+  "added_vol_h1": 614.01,
+  "added_liq": 0.0,
+  "added_venue": "bonding_curve",
   "checks": 0,
-  "last_fdv": 60497.0,
-  "last_vol_h1": 164.85,
-  "peak_fdv": 60497.0
+  "last_fdv": 54201.19,
+  "last_vol_h1": 614.01,
+  "peak_fdv": 54201.19
  }
 }
