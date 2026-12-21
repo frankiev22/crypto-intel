@@ -1003,3 +1003,17 @@
 {"name": "paperv3.close", "ts": 1797809222, "n": 1, "detail": "Taylor MAX_HOLD", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1797809276, "n": 405, "detail": "405 rows, universe 246, 20 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1797809277, "n": 33, "detail": "read=7 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797820622, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797820624, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797820625, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797820625, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797820626, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797820627, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797820629, "n": 1, "detail": "14HmzsV2x8CZxFa9UBYhzAWh", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797820630, "n": 9, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1797820630, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1797820633, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1797820633, "n": 16, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797820635, "n": 1, "detail": "PINKY NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1797820666, "n": 413, "detail": "413 rows, universe 229, 17 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1797820666, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
