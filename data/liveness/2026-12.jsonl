@@ -1017,3 +1017,26 @@
 {"name": "paperv3.close", "ts": 1797820635, "n": 1, "detail": "PINKY NO_SELL_ROUTE", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1797820666, "n": 413, "detail": "413 rows, universe 229, 17 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1797820666, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797846044, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797846044, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797846045, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797846047, "n": 1, "detail": "33kYkqd7cLb9Qzx2kCahFdNZ", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797846048, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797846048, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797846049, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797846051, "n": 1, "detail": "2Y2rnxS31tb8VBxYZJgAMaiw", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797846052, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797846052, "n": 3, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1797846052, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1797846070, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1797846071, "n": 17, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797846071, "n": 1, "detail": "PEPEMAS MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797846071, "n": 1, "detail": "INSTAR MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797846071, "n": 1, "detail": "LAMPORT MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797846072, "n": 1, "detail": "Ultimate MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797846072, "n": 1, "detail": "INSTAR MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797846072, "n": 1, "detail": "Caldera NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797846072, "n": 1, "detail": "OPAI NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797846072, "n": 1, "detail": "ADAM NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1797846126, "n": 405, "detail": "405 rows, universe 245, 17 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1797846126, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
