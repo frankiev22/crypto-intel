@@ -1,34 +1,4 @@
 {
- "4Ags9F6VaZyfD4xi9JHUHr3Z1AeVv5cpJWufNeg8k4SL": {
-  "contract": "4Ags9F6VaZyfD4xi9JHUHr3Z1AeVv5cpJWufNeg8k4SL",
-  "pair": "87EcWy4nTW9o3AuLdUY7jG2x5N9VPvicgYC5uwVAkqgK",
-  "symbol": "NLV",
-  "network": "solana",
-  "added_ts": 1797881605,
-  "added_fdv": 51912.49,
-  "added_vol_h1": 1030.83,
-  "added_liq": 0.0,
-  "added_venue": "bonding_curve",
-  "checks": 3,
-  "last_fdv": 56398.45,
-  "last_vol_h1": null,
-  "peak_fdv": 56398.45
- },
- "GaNjtsTM87ywvL2CxTDsbNGX7Ns49t99RM4iLXtdh666": {
-  "contract": "GaNjtsTM87ywvL2CxTDsbNGX7Ns49t99RM4iLXtdh666",
-  "pair": "EoR5zcxQxQhjcUx9uVurotoB32BY6QNxAFX4qdtSnhFQ",
-  "symbol": "DAMIEN",
-  "network": "solana",
-  "added_ts": 1797881606,
-  "added_fdv": 47455.0,
-  "added_vol_h1": 7681.57,
-  "added_liq": 13954.75,
-  "added_venue": "amm",
-  "checks": 3,
-  "last_fdv": 64324.0,
-  "last_vol_h1": null,
-  "peak_fdv": 64324.0
- },
  "J2czmxurWjuSdrs1dWwwAB2Z4B9x3iqEGyhkYKPwpump": {
   "contract": "J2czmxurWjuSdrs1dWwwAB2Z4B9x3iqEGyhkYKPwpump",
   "pair": "FYFpYtrXxi8fMqQjL7rEajBoESd5GjKooFY9Xke4CFxm",
@@ -39,9 +9,39 @@
   "added_vol_h1": 1693.97,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 2,
+  "checks": 3,
   "last_fdv": 47143.68,
   "last_vol_h1": null,
   "peak_fdv": 47143.68
+ },
+ "2tWCngMqs835SjqWarNzEUYZCk5HRSNDScm4BvE47usB": {
+  "contract": "2tWCngMqs835SjqWarNzEUYZCk5HRSNDScm4BvE47usB",
+  "pair": "vNQx5J3PndC5Sj4eSUuNmN9zioic7iqDmFmLPhrhbaE",
+  "symbol": "ZBANK",
+  "network": "solana",
+  "added_ts": 1797974699,
+  "added_fdv": 66376.0,
+  "added_vol_h1": 0.08,
+  "added_liq": 0.08,
+  "added_venue": "amm",
+  "checks": 0,
+  "last_fdv": 66376.0,
+  "last_vol_h1": 0.08,
+  "peak_fdv": 66376.0
+ },
+ "ASDXhTkJtUyAhhxbqckneKiYr4htHfduJAaLxjSTqfsS": {
+  "contract": "ASDXhTkJtUyAhhxbqckneKiYr4htHfduJAaLxjSTqfsS",
+  "pair": "5FotBVCxDbjMSgAgN45peZ7PAxrfenLfpygKmJeFVV1n",
+  "symbol": "BISCUIT",
+  "network": "solana",
+  "added_ts": 1797974701,
+  "added_fdv": 60906.0,
+  "added_vol_h1": 48795.66,
+  "added_liq": 16432.6,
+  "added_venue": "amm",
+  "checks": 0,
+  "last_fdv": 60906.0,
+  "last_vol_h1": 48795.66,
+  "peak_fdv": 60906.0
  }
 }
