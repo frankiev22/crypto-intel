@@ -1058,3 +1058,22 @@
 {"name": "paperv3.close", "ts": 1797881620, "n": 1, "detail": "Nova NO_SELL_ROUTE", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1797881659, "n": 381, "detail": "381 rows, universe 267, 23 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1797881659, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797904265, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797904267, "n": 1, "detail": "AWfQULQPsWKcxsfeKU9aBFwf", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797904268, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797904269, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797904270, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1797904272, "n": 1, "detail": "9yLFAkezr54o8KiyvWFiwPiS", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1797904272, "n": 8, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1797904272, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1797904284, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1797904285, "n": 11, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797904286, "n": 1, "detail": "ayo? MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797904286, "n": 1, "detail": "Pinky MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797904287, "n": 1, "detail": "calling MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797904288, "n": 1, "detail": "Nik MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797904288, "n": 1, "detail": "EIM1 MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797904289, "n": 1, "detail": "DAMIEN NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1797904290, "n": 1, "detail": "FUN TARGET", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1797904339, "n": 408, "detail": "408 rows, universe 261, 18 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1797904340, "n": 33, "detail": "read=7 controlled=2 stale=0", "origin": "scheduled"}
