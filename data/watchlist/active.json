@@ -9,7 +9,7 @@
   "added_vol_h1": 27714.46,
   "added_liq": 14011.55,
   "added_venue": "amm",
-  "checks": 2,
+  "checks": 3,
   "last_fdv": 43261.0,
   "last_vol_h1": null,
   "peak_fdv": 46127.0
@@ -24,7 +24,7 @@
   "added_vol_h1": 11071.79,
   "added_liq": 87051.55,
   "added_venue": "amm",
-  "checks": 2,
+  "checks": 3,
   "last_fdv": 60547.0,
   "last_vol_h1": null,
   "peak_fdv": 60547.0
@@ -39,7 +39,7 @@
   "added_vol_h1": 1030.83,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 1,
+  "checks": 2,
   "last_fdv": 56398.45,
   "last_vol_h1": null,
   "peak_fdv": 56398.45
@@ -54,25 +54,10 @@
   "added_vol_h1": 7681.57,
   "added_liq": 13954.75,
   "added_venue": "amm",
-  "checks": 1,
+  "checks": 2,
   "last_fdv": 64324.0,
   "last_vol_h1": null,
   "peak_fdv": 64324.0
- },
- "AWfQULQPsWKcxsfeKU9aBFwfjEJkEHEbCzJbLR3wS5kR": {
-  "contract": "AWfQULQPsWKcxsfeKU9aBFwfjEJkEHEbCzJbLR3wS5kR",
-  "pair": "3131GZjRdLpbn8ie9kwuS8tmz3UKxsGTgtiMaT8KxvAS",
-  "symbol": "FUN",
-  "network": "solana",
-  "added_ts": 1797904265,
-  "added_fdv": 60723.0,
-  "added_vol_h1": 0.27,
-  "added_liq": 0.25,
-  "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 60723.0,
-  "last_vol_h1": 0.27,
-  "peak_fdv": 60723.0
  },
  "J2czmxurWjuSdrs1dWwwAB2Z4B9x3iqEGyhkYKPwpump": {
   "contract": "J2czmxurWjuSdrs1dWwwAB2Z4B9x3iqEGyhkYKPwpump",
@@ -84,24 +69,9 @@
   "added_vol_h1": 1693.97,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 0,
-  "last_fdv": 47122.12,
-  "last_vol_h1": 1693.97,
+  "checks": 1,
+  "last_fdv": 46652.69,
+  "last_vol_h1": 0.19,
   "peak_fdv": 47122.12
- },
- "9yLFAkezr54o8KiyvWFiwPiSVCX7CCGi9qURnVgYmfTM": {
-  "contract": "9yLFAkezr54o8KiyvWFiwPiSVCX7CCGi9qURnVgYmfTM",
-  "pair": "DJBarWkxws4dkVafpudNcjkkj64FMGtnnMvJMNzoZQeU",
-  "symbol": "SI",
-  "network": "solana",
-  "added_ts": 1797904270,
-  "added_fdv": 45253.0,
-  "added_vol_h1": 94300.89,
-  "added_liq": 13741.86,
-  "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 45253.0,
-  "last_vol_h1": 94300.89,
-  "peak_fdv": 45253.0
  }
 }
