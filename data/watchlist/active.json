@@ -9,25 +9,10 @@
   "added_vol_h1": 1693.97,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 3,
+  "checks": 4,
   "last_fdv": 47143.68,
   "last_vol_h1": null,
   "peak_fdv": 47143.68
- },
- "2tWCngMqs835SjqWarNzEUYZCk5HRSNDScm4BvE47usB": {
-  "contract": "2tWCngMqs835SjqWarNzEUYZCk5HRSNDScm4BvE47usB",
-  "pair": "vNQx5J3PndC5Sj4eSUuNmN9zioic7iqDmFmLPhrhbaE",
-  "symbol": "ZBANK",
-  "network": "solana",
-  "added_ts": 1797974699,
-  "added_fdv": 66376.0,
-  "added_vol_h1": 0.08,
-  "added_liq": 0.08,
-  "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 66376.0,
-  "last_vol_h1": 0.08,
-  "peak_fdv": 66376.0
  },
  "ASDXhTkJtUyAhhxbqckneKiYr4htHfduJAaLxjSTqfsS": {
   "contract": "ASDXhTkJtUyAhhxbqckneKiYr4htHfduJAaLxjSTqfsS",
@@ -39,9 +24,9 @@
   "added_vol_h1": 48795.66,
   "added_liq": 16432.6,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 60906.0,
-  "last_vol_h1": 48795.66,
+  "checks": 1,
+  "last_fdv": 44243.0,
+  "last_vol_h1": null,
   "peak_fdv": 60906.0
  }
 }
