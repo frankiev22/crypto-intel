@@ -9,7 +9,7 @@
   "added_vol_h1": 59130.87,
   "added_liq": 14995.17,
   "added_venue": "amm",
-  "checks": 3,
+  "checks": 4,
   "last_fdv": 66981.0,
   "last_vol_h1": null,
   "peak_fdv": 66981.0
@@ -24,7 +24,7 @@
   "added_vol_h1": 674.7,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 3,
+  "checks": 4,
   "last_fdv": 68059.7,
   "last_vol_h1": null,
   "peak_fdv": 68059.7
@@ -39,7 +39,7 @@
   "added_vol_h1": 1642.71,
   "added_liq": 1458.55,
   "added_venue": "amm",
-  "checks": 3,
+  "checks": 4,
   "last_fdv": null,
   "last_vol_h1": null,
   "peak_fdv": 53853.0
@@ -54,7 +54,7 @@
   "added_vol_h1": 714.91,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 2,
+  "checks": 3,
   "last_fdv": 62988.91,
   "last_vol_h1": null,
   "peak_fdv": 62988.91
@@ -69,7 +69,7 @@
   "added_vol_h1": 8403.38,
   "added_liq": 1671.24,
   "added_venue": "amm",
-  "checks": 1,
+  "checks": 2,
   "last_fdv": null,
   "last_vol_h1": null,
   "peak_fdv": 61777.0
@@ -84,9 +84,24 @@
   "added_vol_h1": 1043.48,
   "added_liq": 1486.71,
   "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 55301.0,
-  "last_vol_h1": 1043.48,
+  "checks": 1,
+  "last_fdv": null,
+  "last_vol_h1": null,
   "peak_fdv": 55301.0
+ },
+ "8kGazpDwNkadAHgagGbe9CoatiH4RuSh453k8NAFpump": {
+  "contract": "8kGazpDwNkadAHgagGbe9CoatiH4RuSh453k8NAFpump",
+  "pair": "335jyuQ4rH15MpgMzhQdPsyBwbwCXFkTRXimQum2ZjNw",
+  "symbol": "xmastogi",
+  "network": "solana",
+  "added_ts": 1798098655,
+  "added_fdv": 65859.78,
+  "added_vol_h1": 580.79,
+  "added_liq": 0.0,
+  "added_venue": "bonding_curve",
+  "checks": 0,
+  "last_fdv": 65859.78,
+  "last_vol_h1": 580.79,
+  "peak_fdv": 65859.78
  }
 }
