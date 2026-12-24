@@ -1255,3 +1255,18 @@
 {"name": "paperv3.close", "ts": 1798098670, "n": 1, "detail": "BURQAT MAX_HOLD", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1798098712, "n": 387, "detail": "387 rows, universe 225, 22 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1798098712, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798125385, "n": 1, "detail": "3UZBMh6dzfEc5EaUDxagJbgH", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798125387, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798125387, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798125388, "n": 1, "detail": "CKEA48fhNSFmNdT6gsEi4TmW", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798125389, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798125391, "n": 1, "detail": "8VJzm1py4xXDpjx9Lq47Ts3W", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798125392, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798125392, "n": 7, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1798125392, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1798125400, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1798125400, "n": 14, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798125401, "n": 1, "detail": "KIT MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798125401, "n": 1, "detail": "KIT MAX_HOLD", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1798125445, "n": 365, "detail": "365 rows, universe 211, 21 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1798125446, "n": 33, "detail": "read=7 controlled=2 stale=0", "origin": "scheduled"}

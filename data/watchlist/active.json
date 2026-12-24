@@ -1,49 +1,4 @@
 {
- "4buYSGs39guKNRinzjdjigzbWyTZJiTDwgArPGxxeMYv": {
-  "contract": "4buYSGs39guKNRinzjdjigzbWyTZJiTDwgArPGxxeMYv",
-  "pair": "6oZdQMfuC8PoNFbqeHc8uxpvB1EyegS1JWpHVZAJXURd",
-  "symbol": "KIT",
-  "network": "solana",
-  "added_ts": 1798012589,
-  "added_fdv": 53909.0,
-  "added_vol_h1": 59130.87,
-  "added_liq": 14995.17,
-  "added_venue": "amm",
-  "checks": 4,
-  "last_fdv": 66981.0,
-  "last_vol_h1": null,
-  "peak_fdv": 66981.0
- },
- "4JmLSHzdfN4TGodfvp43KC3ZUpSAwJEXrUnV8Nskncsc": {
-  "contract": "4JmLSHzdfN4TGodfvp43KC3ZUpSAwJEXrUnV8Nskncsc",
-  "pair": "8XL4zQXjTQkCNrLymDdHz8ks4GfKK2wdMQTnPK7GVbVk",
-  "symbol": "BLOOD",
-  "network": "solana",
-  "added_ts": 1798012595,
-  "added_fdv": 64951.33,
-  "added_vol_h1": 674.7,
-  "added_liq": 0.0,
-  "added_venue": "bonding_curve",
-  "checks": 4,
-  "last_fdv": 68059.7,
-  "last_vol_h1": null,
-  "peak_fdv": 68059.7
- },
- "3CduYmF11UqENwpzSRxt14xJ1wdnuYpRKSxebsvxwJn7": {
-  "contract": "3CduYmF11UqENwpzSRxt14xJ1wdnuYpRKSxebsvxwJn7",
-  "pair": "AoyGNn7SJafvjFEBAcwmhZ3TCgUGxNtUbXtFVtKPAR3n",
-  "symbol": "TRENCH",
-  "network": "solana",
-  "added_ts": 1798012599,
-  "added_fdv": 53853.0,
-  "added_vol_h1": 1642.71,
-  "added_liq": 1458.55,
-  "added_venue": "amm",
-  "checks": 4,
-  "last_fdv": null,
-  "last_vol_h1": null,
-  "peak_fdv": 53853.0
- },
  "qJYpMKXTd7Aze3HyUc5WdwjwtzaCE8CnMKK4ujDv4sw": {
   "contract": "qJYpMKXTd7Aze3HyUc5WdwjwtzaCE8CnMKK4ujDv4sw",
   "pair": "BAhyWS6hBHAkoigYcz1U6irJQRs8nbcgQouzW9p6zMCE",
@@ -54,7 +9,7 @@
   "added_vol_h1": 714.91,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 3,
+  "checks": 4,
   "last_fdv": 62988.91,
   "last_vol_h1": null,
   "peak_fdv": 62988.91
@@ -69,7 +24,7 @@
   "added_vol_h1": 8403.38,
   "added_liq": 1671.24,
   "added_venue": "amm",
-  "checks": 2,
+  "checks": 3,
   "last_fdv": null,
   "last_vol_h1": null,
   "peak_fdv": 61777.0
@@ -84,7 +39,7 @@
   "added_vol_h1": 1043.48,
   "added_liq": 1486.71,
   "added_venue": "amm",
-  "checks": 1,
+  "checks": 2,
   "last_fdv": null,
   "last_vol_h1": null,
   "peak_fdv": 55301.0
@@ -99,9 +54,9 @@
   "added_vol_h1": 580.79,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 0,
-  "last_fdv": 65859.78,
-  "last_vol_h1": 580.79,
-  "peak_fdv": 65859.78
+  "checks": 1,
+  "last_fdv": 65867.04,
+  "last_vol_h1": null,
+  "peak_fdv": 65867.04
  }
 }
