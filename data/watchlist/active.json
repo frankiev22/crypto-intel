@@ -1,32 +1,32 @@
 {
- "8kGazpDwNkadAHgagGbe9CoatiH4RuSh453k8NAFpump": {
-  "contract": "8kGazpDwNkadAHgagGbe9CoatiH4RuSh453k8NAFpump",
-  "pair": "335jyuQ4rH15MpgMzhQdPsyBwbwCXFkTRXimQum2ZjNw",
-  "symbol": "xmastogi",
+ "C3mrMVsi2phj9ButynUJEc9kZoBRjQ6AByuk8wxQUUiB": {
+  "contract": "C3mrMVsi2phj9ButynUJEc9kZoBRjQ6AByuk8wxQUUiB",
+  "pair": "EgPYn8B6oZLgibs3UYPbwPLLvMmRGp6mj1F8m7wqfdgx",
+  "symbol": "DOGEHELP",
   "network": "solana",
-  "added_ts": 1798098655,
-  "added_fdv": 65859.78,
-  "added_vol_h1": 580.79,
+  "added_ts": 1798231311,
+  "added_fdv": 45121.38,
+  "added_vol_h1": 1118.04,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 4,
-  "last_fdv": 67823.6,
-  "last_vol_h1": null,
-  "peak_fdv": 67823.6
- },
- "7W9niXjiyKt441gTWRKXUmAqdRcp1t6KcFMyjcUgF8ZK": {
-  "contract": "7W9niXjiyKt441gTWRKXUmAqdRcp1t6KcFMyjcUgF8ZK",
-  "pair": "E79gsjBES1WgDd2a1dB1hwcSw5awMZ8c2JX2kAPKSRX6",
-  "symbol": "Christmas",
-  "network": "solana",
-  "added_ts": 1798184225,
-  "added_fdv": 49499.0,
-  "added_vol_h1": 190321.56,
-  "added_liq": 88437.7,
-  "added_venue": "amm",
   "checks": 0,
-  "last_fdv": 49499.0,
-  "last_vol_h1": 190321.56,
-  "peak_fdv": 49499.0
+  "last_fdv": 45121.38,
+  "last_vol_h1": 1118.04,
+  "peak_fdv": 45121.38
+ },
+ "7Q7kjeqFeNz6TbgCgx8tbHB7ngoiBGGdQBxn2qCftNox": {
+  "contract": "7Q7kjeqFeNz6TbgCgx8tbHB7ngoiBGGdQBxn2qCftNox",
+  "pair": "ExMmtEA5X4zLz1GSibz5SGEuL5tEr7wJGGJXZFPojSYx",
+  "symbol": "JELLYINU",
+  "network": "solana",
+  "added_ts": 1798231311,
+  "added_fdv": 63883.43,
+  "added_vol_h1": 745.68,
+  "added_liq": 0.0,
+  "added_venue": "bonding_curve",
+  "checks": 0,
+  "last_fdv": 63883.43,
+  "last_vol_h1": 745.68,
+  "peak_fdv": 63883.43
  }
 }

@@ -1352,3 +1352,14 @@
 {"name": "paperv3.close", "ts": 1798211573, "n": 1, "detail": "Christmas NO_SELL_ROUTE", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1798211620, "n": 376, "detail": "376 rows, universe 255, 20 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1798211620, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798231311, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798231311, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798231312, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798231314, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798231314, "n": 2, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1798231314, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1798231314, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1798231314, "n": 17, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798231315, "n": 1, "detail": "Fuku NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1798231352, "n": 389, "detail": "389 rows, universe 231, 20 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1798231353, "n": 33, "detail": "read=7 controlled=2 stale=0", "origin": "scheduled"}
