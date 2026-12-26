@@ -9,7 +9,7 @@
   "added_vol_h1": 1118.04,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 3,
+  "checks": 4,
   "last_fdv": 48159.01,
   "last_vol_h1": null,
   "peak_fdv": 48159.01
@@ -24,7 +24,7 @@
   "added_vol_h1": 745.68,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 3,
+  "checks": 4,
   "last_fdv": 66151.95,
   "last_vol_h1": null,
   "peak_fdv": 66151.95
@@ -39,7 +39,7 @@
   "added_vol_h1": 11338.53,
   "added_liq": 0.07,
   "added_venue": "amm",
-  "checks": 2,
+  "checks": 3,
   "last_fdv": 47823.0,
   "last_vol_h1": null,
   "peak_fdv": 47823.0
@@ -54,9 +54,9 @@
   "added_vol_h1": 624.9,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 0,
-  "last_fdv": 55224.87,
-  "last_vol_h1": 624.9,
-  "peak_fdv": 55224.87
+  "checks": 1,
+  "last_fdv": 65176.04,
+  "last_vol_h1": null,
+  "peak_fdv": 65176.04
  }
 }
