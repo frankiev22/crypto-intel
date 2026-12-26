@@ -1,34 +1,4 @@
 {
- "C3mrMVsi2phj9ButynUJEc9kZoBRjQ6AByuk8wxQUUiB": {
-  "contract": "C3mrMVsi2phj9ButynUJEc9kZoBRjQ6AByuk8wxQUUiB",
-  "pair": "EgPYn8B6oZLgibs3UYPbwPLLvMmRGp6mj1F8m7wqfdgx",
-  "symbol": "DOGEHELP",
-  "network": "solana",
-  "added_ts": 1798231311,
-  "added_fdv": 45121.38,
-  "added_vol_h1": 1118.04,
-  "added_liq": 0.0,
-  "added_venue": "bonding_curve",
-  "checks": 4,
-  "last_fdv": 48159.01,
-  "last_vol_h1": null,
-  "peak_fdv": 48159.01
- },
- "7Q7kjeqFeNz6TbgCgx8tbHB7ngoiBGGdQBxn2qCftNox": {
-  "contract": "7Q7kjeqFeNz6TbgCgx8tbHB7ngoiBGGdQBxn2qCftNox",
-  "pair": "ExMmtEA5X4zLz1GSibz5SGEuL5tEr7wJGGJXZFPojSYx",
-  "symbol": "JELLYINU",
-  "network": "solana",
-  "added_ts": 1798231311,
-  "added_fdv": 63883.43,
-  "added_vol_h1": 745.68,
-  "added_liq": 0.0,
-  "added_venue": "bonding_curve",
-  "checks": 4,
-  "last_fdv": 66151.95,
-  "last_vol_h1": null,
-  "peak_fdv": 66151.95
- },
  "gZrNDRdKNn1pLC17ck5ma7LT31jeVKnZRt22Cg9moon": {
   "contract": "gZrNDRdKNn1pLC17ck5ma7LT31jeVKnZRt22Cg9moon",
   "pair": "4GUgT7A3RVa2UMfoZXthamihZo5a8GAiswoxhGuiXdcF",
@@ -39,7 +9,7 @@
   "added_vol_h1": 11338.53,
   "added_liq": 0.07,
   "added_venue": "amm",
-  "checks": 3,
+  "checks": 4,
   "last_fdv": 47823.0,
   "last_vol_h1": null,
   "peak_fdv": 47823.0
@@ -54,7 +24,7 @@
   "added_vol_h1": 624.9,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 1,
+  "checks": 2,
   "last_fdv": 65176.04,
   "last_vol_h1": null,
   "peak_fdv": 65176.04
