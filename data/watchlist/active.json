@@ -9,7 +9,7 @@
   "added_vol_h1": 1118.04,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 1,
+  "checks": 2,
   "last_fdv": 48159.01,
   "last_vol_h1": null,
   "peak_fdv": 48159.01
@@ -24,7 +24,7 @@
   "added_vol_h1": 745.68,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 1,
+  "checks": 2,
   "last_fdv": 66151.95,
   "last_vol_h1": null,
   "peak_fdv": 66151.95
@@ -39,9 +39,24 @@
   "added_vol_h1": 11338.53,
   "added_liq": 0.07,
   "added_venue": "amm",
-  "checks": 0,
+  "checks": 1,
   "last_fdv": 47823.0,
-  "last_vol_h1": 11338.53,
+  "last_vol_h1": null,
   "peak_fdv": 47823.0
+ },
+ "75c6iGcDRG3KXpiRwxFZceC7RLY1scBGjaCzPubcqNmS": {
+  "contract": "75c6iGcDRG3KXpiRwxFZceC7RLY1scBGjaCzPubcqNmS",
+  "pair": "C8uEdY7AgGpFDbiVApYNWhF3CiZME9jDdfw6tVA7cYa5",
+  "symbol": "DUET",
+  "network": "solana",
+  "added_ts": 1798267716,
+  "added_fdv": 56084.0,
+  "added_vol_h1": 448223.07,
+  "added_liq": 90868.11,
+  "added_venue": "amm",
+  "checks": 0,
+  "last_fdv": 56084.0,
+  "last_vol_h1": 448223.07,
+  "peak_fdv": 56084.0
  }
 }
