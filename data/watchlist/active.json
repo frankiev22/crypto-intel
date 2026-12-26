@@ -9,10 +9,10 @@
   "added_vol_h1": 1118.04,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
-  "checks": 0,
-  "last_fdv": 45121.38,
-  "last_vol_h1": 1118.04,
-  "peak_fdv": 45121.38
+  "checks": 1,
+  "last_fdv": 48159.01,
+  "last_vol_h1": null,
+  "peak_fdv": 48159.01
  },
  "7Q7kjeqFeNz6TbgCgx8tbHB7ngoiBGGdQBxn2qCftNox": {
   "contract": "7Q7kjeqFeNz6TbgCgx8tbHB7ngoiBGGdQBxn2qCftNox",
@@ -24,9 +24,24 @@
   "added_vol_h1": 745.68,
   "added_liq": 0.0,
   "added_venue": "bonding_curve",
+  "checks": 1,
+  "last_fdv": 66151.95,
+  "last_vol_h1": null,
+  "peak_fdv": 66151.95
+ },
+ "gZrNDRdKNn1pLC17ck5ma7LT31jeVKnZRt22Cg9moon": {
+  "contract": "gZrNDRdKNn1pLC17ck5ma7LT31jeVKnZRt22Cg9moon",
+  "pair": "4GUgT7A3RVa2UMfoZXthamihZo5a8GAiswoxhGuiXdcF",
+  "symbol": "PARAFLO",
+  "network": "solana",
+  "added_ts": 1798245675,
+  "added_fdv": 47823.0,
+  "added_vol_h1": 11338.53,
+  "added_liq": 0.07,
+  "added_venue": "amm",
   "checks": 0,
-  "last_fdv": 63883.43,
-  "last_vol_h1": 745.68,
-  "peak_fdv": 63883.43
+  "last_fdv": 47823.0,
+  "last_vol_h1": 11338.53,
+  "peak_fdv": 47823.0
  }
 }
