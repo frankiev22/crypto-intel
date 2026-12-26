@@ -1404,3 +1404,22 @@
 {"name": "paperv3.close", "ts": 1798267738, "n": 1, "detail": "JELLYT NO_SELL_ROUTE", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1798267792, "n": 382, "detail": "382 rows, universe 263, 16 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1798267792, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798292990, "n": 1, "detail": "FDG7JL1bfPquqcKQAT3dzr5y", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798292992, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798292993, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798292993, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798292995, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798292995, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798292996, "n": 1, "detail": "5NnsxTBjbu9X1cdADNEN6k4G", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798292996, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798292998, "n": 8, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1798292998, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1798293005, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "milestone.graduated", "ts": 1798293005, "n": 1, "detail": "graduated 75c6iGcDRG3KXpiRwxFZceC7RLY1scBGjaCzPubcqNmS", "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1798293005, "n": 13, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798293006, "n": 1, "detail": "Ollie MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798293006, "n": 1, "detail": "JELLYT MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798293007, "n": 1, "detail": "Anthropic MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798293007, "n": 1, "detail": "CUBA NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1798293048, "n": 375, "detail": "375 rows, universe 246, 19 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1798293048, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
