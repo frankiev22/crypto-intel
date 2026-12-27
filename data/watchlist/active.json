@@ -1,19 +1,4 @@
 {
- "9gpYrn1s5H5shb8Thge1X5VCqWDBq9nswnBxmMZm75xV": {
-  "contract": "9gpYrn1s5H5shb8Thge1X5VCqWDBq9nswnBxmMZm75xV",
-  "pair": "C2BLnxru4UATmY9bm2fRNVT6ge7MQ5pvf44t2xkc73qz",
-  "symbol": "Pilly",
-  "network": "solana",
-  "added_ts": 1798292990,
-  "added_fdv": 55224.87,
-  "added_vol_h1": 624.9,
-  "added_liq": 0.0,
-  "added_venue": "bonding_curve",
-  "checks": 4,
-  "last_fdv": 65176.04,
-  "last_vol_h1": null,
-  "peak_fdv": 65176.04
- },
  "HwxjzYBWafoR8D1uv9Y8rkCvy4sz4uCWECPuSETFsc4z": {
   "contract": "HwxjzYBWafoR8D1uv9Y8rkCvy4sz4uCWECPuSETFsc4z",
   "pair": "AwtYqSj2XgexinQhxN6sgUzUj7g9davuAaMT2p6A7d3M",
@@ -24,9 +9,24 @@
   "added_vol_h1": 12247.91,
   "added_liq": 0.0,
   "added_venue": "amm",
-  "checks": 1,
+  "checks": 2,
   "last_fdv": 52954.0,
   "last_vol_h1": null,
   "peak_fdv": 52954.0
+ },
+ "ASbipPUTvR3dF1NhFC6xZPAtDXyjMMKYvG8zA2b9BJUd": {
+  "contract": "ASbipPUTvR3dF1NhFC6xZPAtDXyjMMKYvG8zA2b9BJUd",
+  "pair": "65Pid9ywTBuyFcMoqXfUrkgGF5R9cZ3AQPsKgS11oQE9",
+  "symbol": "SI",
+  "network": "solana",
+  "added_ts": 1798386310,
+  "added_fdv": 58915.0,
+  "added_vol_h1": 167.75,
+  "added_liq": 501.96,
+  "added_venue": "amm",
+  "checks": 0,
+  "last_fdv": 58915.0,
+  "last_vol_h1": 167.75,
+  "peak_fdv": 58915.0
  }
 }
