@@ -1469,3 +1469,20 @@
 {"name": "paperv3.close", "ts": 1798336429, "n": 1, "detail": "SPACEXMAS MAX_HOLD", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1798336457, "n": 380, "detail": "380 rows, universe 259, 16 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1798336457, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798360960, "n": 1, "detail": "7XgKeax3riJM36uhdyZgmGd6", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798360963, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798360963, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798360965, "n": 1, "detail": "9ZhUzXfFde2eaxijM5RnQP9P", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798360967, "n": 1, "detail": "Hn459m2vcCEgofdS5HfsCNSp", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798360967, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798360968, "n": 1, "detail": "7vFwXbxhMMMmh1Gswoe7MQYQ", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798360970, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798360970, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1798360970, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1798360985, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1798360986, "n": 12, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798360986, "n": 1, "detail": "NIO MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798360986, "n": 1, "detail": "DUET MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798360986, "n": 1, "detail": "GLITCH NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1798361027, "n": 380, "detail": "380 rows, universe 235, 21 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1798361027, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
