@@ -9,24 +9,9 @@
   "added_vol_h1": 12247.91,
   "added_liq": 0.0,
   "added_venue": "amm",
-  "checks": 2,
+  "checks": 3,
   "last_fdv": 52954.0,
   "last_vol_h1": null,
   "peak_fdv": 52954.0
- },
- "ASbipPUTvR3dF1NhFC6xZPAtDXyjMMKYvG8zA2b9BJUd": {
-  "contract": "ASbipPUTvR3dF1NhFC6xZPAtDXyjMMKYvG8zA2b9BJUd",
-  "pair": "65Pid9ywTBuyFcMoqXfUrkgGF5R9cZ3AQPsKgS11oQE9",
-  "symbol": "SI",
-  "network": "solana",
-  "added_ts": 1798386310,
-  "added_fdv": 58915.0,
-  "added_vol_h1": 167.75,
-  "added_liq": 501.96,
-  "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 58915.0,
-  "last_vol_h1": 167.75,
-  "peak_fdv": 58915.0
  }
 }
