@@ -1,32 +1,17 @@
 {
- "BaQXTreayApWwZh9mZeYp8KWjanpaM8eJBYiRWL4CuRr": {
-  "contract": "BaQXTreayApWwZh9mZeYp8KWjanpaM8eJBYiRWL4CuRr",
-  "pair": "2JvjdmugFAHS1YtauCJmM8awtkDmFsbLZUUM8WDyfMGr",
-  "symbol": "TRF",
+ "AuXBPWuhTPXpQiQ9RY3wrFTPcB2zTcM7PPktzMr8Tz25": {
+  "contract": "AuXBPWuhTPXpQiQ9RY3wrFTPcB2zTcM7PPktzMr8Tz25",
+  "pair": "FfVN7LbZEGJdTMxpoSWghimi3uR3MZmBCAXzi5EUDi41",
+  "symbol": "FCR",
   "network": "solana",
-  "added_ts": 1798438107,
-  "added_fdv": 62463.0,
-  "added_vol_h1": 7995.65,
-  "added_liq": 2842.16,
+  "added_ts": 1798477161,
+  "added_fdv": 67963.0,
+  "added_vol_h1": 95149.88,
+  "added_liq": 94134.9,
   "added_venue": "amm",
   "checks": 0,
-  "last_fdv": 62463.0,
-  "last_vol_h1": 7995.65,
-  "peak_fdv": 62463.0
- },
- "4kcrDtVqa4s6Lx7RpoKNuuYPYDKcDYGqTaoUUUwispc5": {
-  "contract": "4kcrDtVqa4s6Lx7RpoKNuuYPYDKcDYGqTaoUUUwispc5",
-  "pair": "A4smUQHKxmhGSCwtDnKqxvmrifzzu2gGcd5KVVMbLfLE",
-  "symbol": "1B",
-  "network": "solana",
-  "added_ts": 1798438110,
-  "added_fdv": 54299.0,
-  "added_vol_h1": 4748.43,
-  "added_liq": 2648.06,
-  "added_venue": "amm",
-  "checks": 0,
-  "last_fdv": 54299.0,
-  "last_vol_h1": 4748.43,
-  "peak_fdv": 54299.0
+  "last_fdv": 67963.0,
+  "last_vol_h1": 95149.88,
+  "peak_fdv": 67963.0
  }
 }
