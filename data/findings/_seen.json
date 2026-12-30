@@ -23751,5 +23751,29 @@
   "keys": [
    "5LcDtJQZWLkBpxeUhvSyFK6Siiygr85gT46P9U5Xpump"
   ]
+ },
+ "scanner-hit:cfyaibcvubhijhbmtyatfvnbqknlpruczgkpump": {
+  "first_seen": "2026-12-30T23:31:25+00:00",
+  "count": 1,
+  "example": "scanner-hit: 4cfya5iBCvuBhijhBMTY5aTfvNBqKnLPR7Uc2ZGkpump",
+  "keys": [
+   "4cfya5iBCvuBhijhBMTY5aTfvNBqKnLPR7Uc2ZGkpump"
+  ]
+ },
+ "scanner-hit:dwqyfuvfkthlpgpquuiwjmekmuekpump": {
+  "first_seen": "2026-12-30T23:31:25+00:00",
+  "count": 1,
+  "example": "scanner-hit: D57W9QYfU9vfKTh1L2pGp27quuiW8jm8Ekmu8Ek9pump",
+  "keys": [
+   "D57W9QYfU9vfKTh1L2pGp27quuiW8jm8Ekmu8Ek9pump"
+  ]
+ },
+ "scanner-hit:emwkrflllfbhugxhslsmpndfthehvhoammknvzfj": {
+  "first_seen": "2026-12-30T23:31:26+00:00",
+  "count": 1,
+  "example": "scanner-hit: EmWkRfL64LLf7bhuGXh6SLSmPndFThEHVHoAMmKnvzfj",
+  "keys": [
+   "EmWkRfL64LLf7bhuGXh6SLSmPndFThEHVHoAMmKnvzfj"
+  ]
  }
 }
