@@ -1700,3 +1700,23 @@
 {"name": "paperv3.close", "ts": 1798689129, "n": 1, "detail": "VAGINA NO_SELL_ROUTE", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1798689160, "n": 396, "detail": "396 rows, universe 230, 19 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1798689160, "n": 33, "detail": "read=7 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798717877, "n": 1, "detail": "4fuyVL9NGHRemMBpacpJBCRx", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798717880, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798717882, "n": 1, "detail": "BS7M2GuVn4NhuhR4uTwAEMey", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798717884, "n": 1, "detail": "6qtm2W3oWVvkRCZ5yha8GQkW", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798717885, "n": 1, "detail": "PCA3czeqx4MKtuKUvWyNNxiK", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798717887, "n": 1, "detail": "4ZiJqFGkvmwYPXYb72H8pJzL", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798717887, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798717889, "n": 1, "detail": "CirUATjiA8waVh38jfQTg7AG", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798717890, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798717891, "n": 1, "detail": "33i6dke8gRZCxvsnGZ2Ev6dC", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798717891, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798717893, "n": 1, "detail": "4uRqhraxcZyKHM31Gge3un5Q", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798717893, "n": 7, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1798717893, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1798717911, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1798717911, "n": 17, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798717911, "n": 1, "detail": "FEAR MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798717912, "n": 1, "detail": "RETIRE MAX_HOLD", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1798717969, "n": 379, "detail": "379 rows, universe 251, 18 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1798717969, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
