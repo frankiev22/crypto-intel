@@ -1,17 +1,17 @@
 {
- "Dk5HUja2MAUtd72Cf2PnhpdHEg3fLx34J6R8DLaUVfok": {
-  "contract": "Dk5HUja2MAUtd72Cf2PnhpdHEg3fLx34J6R8DLaUVfok",
-  "pair": "8WXQvrqLuBs5dRuK3MgJu1NDsL4Lhzrf2Eaz5QnUcjJM",
-  "symbol": "PIRINOLO",
+ "6v1L5DzmSW3ZudQtbfQhdCrDzXjJ9HSHvUPrTtewnMBr": {
+  "contract": "6v1L5DzmSW3ZudQtbfQhdCrDzXjJ9HSHvUPrTtewnMBr",
+  "pair": "2U9APP35E2G7FpZa4n7SmtLax7hU6U1CYqa7q82bJg5c",
+  "symbol": "5Chan",
   "network": "solana",
-  "added_ts": 1798764654,
-  "added_fdv": 67447.0,
-  "added_vol_h1": 163931.06,
-  "added_liq": 17251.49,
+  "added_ts": 1798842071,
+  "added_fdv": 68545.0,
+  "added_vol_h1": 0.05,
+  "added_liq": 0.09,
   "added_venue": "amm",
   "checks": 0,
-  "last_fdv": 67447.0,
-  "last_vol_h1": 163931.06,
-  "peak_fdv": 67447.0
+  "last_fdv": 68545.0,
+  "last_vol_h1": 0.05,
+  "peak_fdv": 68545.0
  }
 }
