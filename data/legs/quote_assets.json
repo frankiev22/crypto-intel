@@ -285,8 +285,8 @@
    "transfer_fee_bps": 300
   },
   "CdhZy8wrRxNxoV8HtoByXKN7mvS46avtuZ1b39tKfx7": {
-   "checked_at": "2026-12-31T03:52:40Z",
-   "checked_ts": 1798689160.5674784,
+   "checked_at": "2027-01-01T07:48:32Z",
+   "checked_ts": 1798789712.2282944,
    "default_account_state": null,
    "extension_state": {},
    "extensions": [],
@@ -306,8 +306,8 @@
    "transfer_fee_bps": null
   },
   "CzLTZppPdZtTjyq3WGpHLstoc3GLhu7zH5Zg6xUa6Gv5": {
-   "checked_at": "2026-12-31T03:52:40Z",
-   "checked_ts": 1798689160.5674784,
+   "checked_at": "2027-01-01T07:48:32Z",
+   "checked_ts": 1798789712.2282944,
    "default_account_state": "initialized",
    "extension_state": {
     "confidentialTransferMint": {
@@ -331,8 +331,8 @@
     },
     "scaledUiAmountConfig": {
      "authority": "4S7eNNQcLMHeZr8MCX7cPmMKbqnVVUZ1PRRLAopTTeQt",
-     "multiplier": "1.0109143958372528",
-     "newMultiplier": "1.0109143958372528",
+     "multiplier": "1.010914415020826",
+     "newMultiplier": "1.010914415020826",
      "newMultiplierEffectiveTimestamp": 0
     },
     "tokenMetadata": {
@@ -402,9 +402,9 @@
     "new accounts can be forced to start frozen (it is `initialized` today, so they are not)",
     "a transfer hook CAN be installed, but the slot is empty, so no issuer code runs on a transfer today",
     "balances can be confidential, so holdings are not fully auditable",
-    "your DISPLAYED balance is scaled by a multiplier the issuer sets (now 1.0109143958372528, next 1.0109143958372528): this is how a rebasing token pays a dividend without a transfer, and the raw token amount does not change"
+    "your DISPLAYED balance is scaled by a multiplier the issuer sets (now 1.010914415020826, next 1.010914415020826): this is how a rebasing token pays a dividend without a transfer, and the raw token amount does not change"
    ],
-   "scaled_ui_multiplier": "1.0109143958372528",
+   "scaled_ui_multiplier": "1.010914415020826",
    "source": "seed",
    "symbol": "COPX",
    "transfer_fee_bps": null
@@ -427,8 +427,8 @@
    "transfer_fee_bps": null
   },
   "EDTmJjr4VoV9S8ftCQFt4ZBvmDy9s1tBoiWVrmDApump": {
-   "checked_at": "2026-12-31T03:52:40Z",
-   "checked_ts": 1798689160.5674784,
+   "checked_at": "2027-01-01T07:48:32Z",
+   "checked_ts": 1798789712.2282944,
    "default_account_state": null,
    "extension_state": {
     "metadataPointer": {
@@ -464,8 +464,8 @@
    "transfer_fee_bps": null
   },
   "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
-   "checked_at": "2026-12-31T03:52:40Z",
-   "checked_ts": 1798689160.5674784,
+   "checked_at": "2027-01-01T07:48:32Z",
+   "checked_ts": 1798789712.2282944,
    "default_account_state": null,
    "extension_state": {},
    "extensions": [],
@@ -487,8 +487,8 @@
    "transfer_fee_bps": null
   },
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
-   "checked_at": "2026-12-31T03:52:40Z",
-   "checked_ts": 1798689160.5674784,
+   "checked_at": "2027-01-01T07:48:32Z",
+   "checked_ts": 1798789712.2282944,
    "default_account_state": null,
    "extension_state": {},
    "extensions": [],
@@ -634,8 +634,8 @@
    "transfer_fee_bps": 400
   },
   "So11111111111111111111111111111111111111112": {
-   "checked_at": "2026-12-31T03:52:40Z",
-   "checked_ts": 1798689160.5674784,
+   "checked_at": "2027-01-01T07:48:32Z",
+   "checked_ts": 1798789712.2282944,
    "default_account_state": null,
    "extension_state": {},
    "extensions": [],
@@ -695,8 +695,8 @@
    "transfer_fee_bps": 800
   },
   "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W": {
-   "checked_at": "2026-12-31T03:52:40Z",
-   "checked_ts": 1798689160.5674784,
+   "checked_at": "2027-01-01T07:48:32Z",
+   "checked_ts": 1798789712.2282944,
    "default_account_state": "initialized",
    "extension_state": {
     "confidentialTransferMint": {
@@ -837,7 +837,7 @@
    "transfer_fee_bps": null
   }
  },
- "built_at": "2027-01-01T00:52:40Z",
+ "built_at": "2027-01-01T07:48:32Z",
  "harvested_from": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "pair_count": 30,
@@ -989,7 +989,7 @@
   ],
   "known": 33,
   "read_ok": 33,
-  "read_this_pass": 0,
+  "read_this_pass": 7,
   "stale_remaining": 0,
   "taxed": 7
  }
