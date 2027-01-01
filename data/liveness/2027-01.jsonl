@@ -1,0 +1,27 @@
+{"name": "paperv3.open", "ts": 1798764641, "n": 1, "detail": "2t97fDuxNWbb8y9Xy2rY8E9a", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798764643, "n": 1, "detail": "HhAnHtFfi81iHHztKB8yC1Do", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798764644, "n": 1, "detail": "5ovnftgfLY9akYHVrQ3CajZC", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798764646, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798764648, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798764649, "n": 1, "detail": "G4UK2ggA83Ty7RXoJVEh8Bu4", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798764649, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798764650, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798764651, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798764652, "n": 1, "detail": "9k7dUQ1qQBVah6ZJGBAYpTXF", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798764654, "n": 1, "detail": "C4hPjcK4Bfcs5vrj5TYExkxF", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798764654, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798764655, "n": 1, "detail": "Dk5HUja2MAUtd72Cf2PnhpdH", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798764655, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798764656, "n": 4, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1798764656, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1798764671, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "milestone.graduated", "ts": 1798764671, "n": 1, "detail": "graduated 4ZiJqFGkvmwYPXYb72H8pJzLdreVR8kChRpQYXpXxxkv", "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1798764671, "n": 25, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798764671, "n": 1, "detail": "P27 MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798764672, "n": 1, "detail": "BURN MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798764672, "n": 1, "detail": "FCR MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798764672, "n": 1, "detail": "MM MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798764673, "n": 1, "detail": "NewYear27 MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798764673, "n": 1, "detail": "SIRM NO_SELL_ROUTE", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1798764759, "n": 402, "detail": "402 rows, universe 257, 22 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1798764760, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
