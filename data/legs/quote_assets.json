@@ -837,7 +837,7 @@
    "transfer_fee_bps": null
   }
  },
- "built_at": "2027-01-02T09:41:42Z",
+ "built_at": "2027-01-02T16:41:34Z",
  "harvested_from": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "pair_count": 30,
@@ -989,7 +989,7 @@
   ],
   "known": 33,
   "read_ok": 33,
-  "read_this_pass": 7,
+  "read_this_pass": 0,
   "stale_remaining": 0,
   "taxed": 7
  }

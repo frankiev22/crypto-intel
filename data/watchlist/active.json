@@ -1,17 +1,17 @@
 {
- "G38DtwArCJ1usYM5tsdyLazoCAHTMsGgz22Gqy24pump": {
-  "contract": "G38DtwArCJ1usYM5tsdyLazoCAHTMsGgz22Gqy24pump",
-  "pair": "A6G97uTjhCgyVWMZtqnYAQzgWuh1ej4f7vrsh2Wezut",
-  "symbol": "Tesla",
+ "JCMK59acwU9wD1DeDM7ugo5otgEkfsHaEu6f75JwfAxi": {
+  "contract": "JCMK59acwU9wD1DeDM7ugo5otgEkfsHaEu6f75JwfAxi",
+  "pair": "DGYHhsG7GtCAosAcpsBveNZCf1NTbJS2iStLB9Ysy42Z",
+  "symbol": "TITV",
   "network": "solana",
-  "added_ts": 1798858065,
-  "added_fdv": 58035.55,
-  "added_vol_h1": 2050.79,
-  "added_liq": 0.0,
-  "added_venue": "bonding_curve",
+  "added_ts": 1798908029,
+  "added_fdv": 59235.0,
+  "added_vol_h1": 429.45,
+  "added_liq": 1948.07,
+  "added_venue": "amm",
   "checks": 0,
-  "last_fdv": 58035.55,
-  "last_vol_h1": 2050.79,
-  "peak_fdv": 58035.55
+  "last_fdv": 59235.0,
+  "last_vol_h1": 429.45,
+  "peak_fdv": 59235.0
  }
 }
