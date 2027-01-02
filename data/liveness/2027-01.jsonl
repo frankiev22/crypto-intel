@@ -108,3 +108,20 @@
 {"name": "paperv3.close", "ts": 1798858090, "n": 1, "detail": "PIRINOLO MAX_HOLD", "origin": "scheduled"}
 {"name": "market.snapshot", "ts": 1798858132, "n": 406, "detail": "406 rows, universe 265, 18 round trips", "origin": "scheduled"}
 {"name": "legs.registry", "ts": 1798858132, "n": 33, "detail": "read=0 controlled=2 stale=0", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798882838, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798882839, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798882840, "n": 1, "detail": "67Qt9FgPFkt2MVhr7h7Y5tAL", "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798882842, "n": 1, "detail": "44bxoZeit7c2DJsXRSy9gHKZ", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798882842, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798882844, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.open", "ts": 1798882845, "n": 1, "detail": "C85QEgmFNyh6MXD9irF56EpA", "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798882845, "n": 10, "detail": null, "origin": "scheduled"}
+{"name": "scan.observations", "ts": 1798882845, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "fieldguard.check", "ts": 1798882845, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "watchlist.sweep", "ts": 1798882853, "n": 1, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.sweep", "ts": 1798882853, "n": 13, "detail": null, "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798882853, "n": 1, "detail": "Zninja MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798882853, "n": 1, "detail": "Ban MAX_HOLD", "origin": "scheduled"}
+{"name": "paperv3.close", "ts": 1798882854, "n": 1, "detail": "Livestream MAX_HOLD", "origin": "scheduled"}
+{"name": "market.snapshot", "ts": 1798882902, "n": 375, "detail": "375 rows, universe 248, 20 round trips", "origin": "scheduled"}
+{"name": "legs.registry", "ts": 1798882902, "n": 33, "detail": "read=7 controlled=2 stale=0", "origin": "scheduled"}
